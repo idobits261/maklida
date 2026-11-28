@@ -5,7 +5,8 @@ Goal: grow followers and send clicks to the affiliate link (Ted's Woodworking vi
 https://f.mtr.cool/busqrfcvqk
 
 ## Format
-Vertical 1080x1920 MP4, 5 slides, ~15–18 s, blueprint style (render.py). Spec = posts/NNN-slug.json.
+TikTok PHOTO CAROUSEL: 5 vertical 1080x1920 JPG slides, blueprint style (render.py), no music (Buffer's API can't add sound).
+The viewer swipes at their own pace, so slides may carry full explanations; `dur` fields are ignored. Spec = posts/NNN-slug.json.
 Slide types: hook (title, sub; draws `parts` if present), list (items [name, price], total, note),
 cutlist (items [qty, part, size, length_number]), steps (items, tip), text (label, heading, body, fix), cta.
 
