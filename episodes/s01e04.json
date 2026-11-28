@@ -1,0 +1,59 @@
+{
+  "series": "נשלח בטעות",
+  "season": 1,
+  "episode": 4,
+  "owner": "נועה",
+  "end_card": "הפרק הבא מחר",
+  "scenes": [
+    {
+      "chat": "שירן",
+      "avatar": "ש",
+      "color": "#a8617a",
+      "clock": "08:44",
+      "events": [
+        {"from": "them", "text": "אני אסביר לך הכול. רק לא בהודעות", "no_typing": true, "hold": 2.0},
+        {"from": "me", "text": "אז תתקשרי"},
+        {"from": "them", "text": "אני בעבודה. לא יכולה לדבר מפה"},
+        {"from": "me", "text": "שירן. את מפחידה אותי", "hold": 2.2},
+        {"from": "them", "text": "זה לא מה שאת חושבת"},
+        {"from": "them", "text": "בואי אליי בערב. שמונה?"},
+        {"from": "me", "text": "אני אהיה שם", "hold": 2.0},
+        {"clock": "22:12", "pause": 1.4},
+        {"from": "me", "text": "אני עדיין באוטו מתחת לבית שלך"},
+        {"from": "them", "text": "את כועסת?"},
+        {"from": "me", "text": "ראיון עבודה. במלון. שבועיים ולא אמרת מילה", "hold": 2.8},
+        {"from": "them", "text": "לא סיפרתי לאף אחד. גם לא בעבודה"},
+        {"from": "them", "text": "ואז ראיתי אותו שם ונתקעתי"},
+        {"from": "me", "text": "אני רוצה להאמין לך", "hold": 2.4},
+        {"from": "them", "text": "אז תאמיני"},
+        {"from": "me", "text": "ביום שלישי את באה איתי?", "hold": 2.2},
+        {"typing": 1.6},
+        {"pause": 1.0},
+        {"from": "them", "text": "באה", "hold": 2.0},
+        {"from": "them", "text": "אבל יושבים רחוק מהכניסה"},
+        {"from": "me", "text": "אמרתי לעומר שאני בסופר. אני זזה"},
+        {"from": "them", "text": "תכתבי לי כשאת בבית", "hold": 1.8}
+      ]
+    },
+    {
+      "chat": "עומר ❤️",
+      "avatar": "ע",
+      "color": "#5b7a99",
+      "clock": "22:19",
+      "events": [
+        {"from": "them", "text": "איפה את?"},
+        {"from": "me", "text": "בסופר. עוד מעט בבית"},
+        {"from": "them", "text": "בעשר בלילה?"},
+        {"from": "me", "text": "נגמר החלב"},
+        {"from": "them", "text": "הבנתי", "hold": 2.0},
+        {"from": "them", "text": "תביאי גם קפה"},
+        {"from": "me", "text": "בסדר", "hold": 1.8},
+        {"typing": 1.8},
+        {"pause": 1.4},
+        {"typing": 1.6},
+        {"pause": 1.2},
+        {"from": "them", "text": "ומה עשית שעתיים אצל שירן?", "hold": 3.6, "no_typing": true, "sound": "sting"}
+      ]
+    }
+  ]
+}
