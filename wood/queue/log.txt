@@ -138,3 +138,17 @@
  ]
 ]
 
+[2026-11-28 19:12 UTC] 011-face-triangle.json due=now exit=0
+[
+ [
+  "tiktok",
+  {
+   "post": {
+    "id": "6b0b278c6deb644351d0c8e8",
+    "status": "sending",
+    "dueAt": "2026-11-28T19:12:12.433Z"
+   }
+  }
+ ]
+]
+
