@@ -5,7 +5,7 @@ Followers 31 · Likes 119 · ~15 manual carousel posts, best 1,919 views.
 Goal: compare followers on 26.12.2026.
 
 ## Counters
-- Next post number: 011
+- Next post number: 012
 - Next Mistake #: 4
 - Last series used: build (010)
 - Weekly "5 Projects" post: Sundays, first slot
@@ -16,7 +16,7 @@ Goal: compare followers on 26.12.2026.
 ## Used (never repeat)
 - Projects: cedar planter box (001), pine serving tray with handles (004), pine storage crate with handholds (007), pine wall cubby shelf (010)
 - Mistakes: #1 cutting on the line / kerf (002), #2 no pilot hole → split (005), #3 wiping wet glue squeeze-out → stain blotches (008)
-- Tricks: 3-4-5 rule + diagonals for square (003), raise the grain before water-based finish (006), pencil lines to sand a panel flat (009)
+- Tricks: 3-4-5 rule + diagonals for square (003), raise the grain before water-based finish (006), pencil lines to sand a panel flat (009), cabinetmaker's triangle for part orientation (011)
 
 ## Log
 - 26.11.2026: pipeline set up. 001-planter rendered (sample approved by Ido). Waiting for BUFFER_WOOD_KEY.
@@ -27,3 +27,4 @@ Goal: compare followers on 26.12.2026.
 - 26.11.2026 13:20 (daily run): 002-kerf-mistake (Mistake #1) 16:00, 003-345-square (1% Know This) 21:00, 004-serving-tray (Build) 02:00 27.11 — all via GitHub Action, exit=0, Buffer status scheduled → TikTok.
 - 27.11.2026 13:20 (daily run): 005-predrill-split (Mistake #2) 16:00, 006-raise-grain (1% Know This) 21:00, 007-pine-crate (Build) 02:00 28.11 — all via GitHub Action, exit=0, Buffer status scheduled → TikTok.
 - 28.11.2026 13:20 (daily run): 008-glue-squeeze-out (Mistake #3) 16:00, 009-pencil-flat (1% Know This) 21:00, 010-cubby-shelf (Build) 02:00 29.11 — all via GitHub Action, exit=0, Buffer status scheduled → TikTok. Next run (Sunday): first slot = weekly 5 Projects.
+- 28.11.2026 21:12 (manual, Ido asked): carousel TEST. 011-face-triangle (1% Know This, outside rotation) as a 5-image JPG photo carousel (wood/carousels/011-face-triangle/), shareNow via GitHub Action, exit=0, Buffer status sending → TikTok. buffer_post.py/process_queue.py now accept "images" jobs (video jobs unchanged). Daily runs still post videos until Ido decides.
