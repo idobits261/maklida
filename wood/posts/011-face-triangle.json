@@ -1,0 +1,14 @@
+{
+ "id": "011-face-triangle",
+ "series": "1% Know This",
+ "accent": "#4CC9F0",
+ "title": "The pencil triangle that stops you from gluing a board on backwards",
+ "slides": [
+  {"type": "hook", "title": "Ever glued a board on backwards?", "sub": "One pencil triangle prevents it", "dur": 3.0},
+  {"type": "text", "label": "The problem", "heading": "Parts look the same", "body": "After you cut and sand, four legs or three panel boards all look alike. It's easy to flip or swap one, and the glue-up comes out wrong.", "dur": 4.2},
+  {"type": "steps", "heading": "The trick", "items": ["Line the parts up the way they'll go together.", "Draw one big triangle across all of them, point to the front.", "At glue-up, rebuild the triangle. Any piece out of place jumps out."], "tip": "Use pencil, not marker. It sands off later.", "dur": 4.4},
+  {"type": "text", "label": "Why it works", "heading": "Every piece gets a spot", "body": "Each part carries its own slice of the triangle, so a flipped or swapped piece breaks the shape right away. It works for legs, drawer sides and tabletop boards.", "fix": "Mark right after you cut, before you sand.", "dur": 4.2},
+  {"type": "cta", "title": "Want the full plans?", "sub": "Thousands of step-by-step plans with cut lists", "button": "PLANS → LINK IN CAPTION", "next": "Follow for more 1% tricks", "dur": 3.0}
+ ],
+ "caption": "Ever glued a part in backwards? 📐 One pencil triangle across your parts keeps every piece in its place. Save this for the weekend! #woodworking #diy #beginnerwoodworking #woodworkingtips #woodshop 🪵 Full woodworking plans → https://f.mtr.cool/busqrfcvqk"
+}

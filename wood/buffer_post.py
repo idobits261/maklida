@@ -4,7 +4,8 @@
 Auth: Network secret for api.buffer.com in the cloud environment (proxy injects it). Never commit a key.
 
   python3 buffer_post.py channels
-  python3 buffer_post.py post <post_json> <video_url> <dueAt ISO with offset | now>
+  python3 buffer_post.py post <post_json> <video_url | img1_url,img2_url,...> <dueAt ISO with offset | now>
+  (a comma-separated list of .jpg URLs = photo carousel)
 """
 import json, os, sys, urllib.request
 
@@ -56,7 +57,13 @@ def channels():
     return res
 
 
-def post(spec_path, video_url, due_at):
+def post(spec_path, media, due_at):
+    urls = media.split(",")
+    carousel = not urls[0].endswith(".mp4")
+    if carousel:
+        assets = [{"image": {"url": u}} for u in urls]
+    else:
+        assets = [{"video": {"url": urls[0], "metadata": {"thumbnailOffset": 500}}}]
     spec = json.load(open(spec_path))
     caption = spec["caption"]
     results = []
@@ -64,11 +71,16 @@ def post(spec_path, video_url, due_at):
         svc = ch["service"]
         inp = {"text": caption, "channelId": ch["id"], "schedulingType": Enum("automatic"),
                "mode": Enum("shareNow") if due_at == "now" else Enum("customScheduled"),
-               "assets": [{"video": {"url": video_url, "metadata": {"thumbnailOffset": 500}}}]}
+               "assets": assets}
         if due_at != "now":
             inp["dueAt"] = due_at
         if svc == "tiktok":
             inp["metadata"] = {"tiktok": {"title": spec.get("title", spec["slides"][0].get("title", ""))[:90]}}
+        elif svc == "instagram" and carousel:
+            inp["metadata"] = {"instagram": {"type": Enum("carousel"), "shouldShareToFeed": True}}
+        elif svc == "youtube" and carousel:
+            results.append((svc, "skipped (carousel)"))
+            continue
         elif svc == "instagram":
             inp["metadata"] = {"instagram": {"type": Enum("reel"), "shouldShareToFeed": True}}
         elif svc == "youtube":
