@@ -1,0 +1,27 @@
+name: files-post
+on:
+  push:
+    branches: [main]
+    paths: ['files/queue/*.json', 'files/queue/check.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: files-post
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post queued carousels to Buffer
+        env:
+          BUFFER_WOOD_KEY: ${{ secrets.BUFFER_WOOD_KEY }}
+        run: python3 files/process_queue.py
+      - name: Save result
+        if: always()
+        run: |
+          git config user.name "files-bot"
+          git config user.email "noreply@github.com"
+          git add -A files/queue
+          git diff --cached --quiet || git commit -m "files: queue processed"
+          git pull --rebase origin main
+          git push origin main
