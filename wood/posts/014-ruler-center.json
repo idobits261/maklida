@@ -1,0 +1,14 @@
+{
+ "id": "014-ruler-center",
+ "series": "1% Know This",
+ "accent": "#4CC9F0",
+ "title": "Find the center of any board without math: tilt your ruler",
+ "slides": [
+  {"type": "hook", "title": "Find the center with zero math", "sub": "Just tilt your ruler", "dur": 3.0},
+  {"type": "text", "label": "The problem", "heading": "Boards are odd widths", "body": "A 1×4 is really 3½\" wide, and after a rip it might be 3 5/16\". Halving fractions in your head is where wrong marks come from.", "dur": 4.0},
+  {"type": "steps", "heading": "The trick", "items": ["Lay the ruler across the board at an angle.", "Tilt it until 0\" and 4\" sit right on the two edges.", "Mark at 2\". That's the exact center."], "tip": "Do it twice along the board and connect the marks for a center line.", "dur": 4.4},
+  {"type": "text", "label": "Why it works", "heading": "Any tilt, same middle", "body": "The ruler runs edge to edge, so its halfway mark is always halfway across the board. Pick any easy number wider than the board. For thirds, use 0\", 3\", 6\" and 9\".", "fix": "Use a sharp pencil so the mark is one thin line.", "dur": 4.2},
+  {"type": "cta", "title": "Want the full plans?", "sub": "Thousands of step-by-step plans with cut lists", "button": "PLANS → LINK IN CAPTION", "next": "Follow for more 1% tricks", "dur": 3.0}
+ ],
+ "caption": "Stop doing fraction math to find the center 📏 Tilt the ruler to an easy number and mark the middle. Save this for the weekend! #woodworking #diy #woodworkingtips #beginnerwoodworking #woodshop 🪵 Full woodworking plans → https://f.mtr.cool/busqrfcvqk"
+}

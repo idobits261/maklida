@@ -1,0 +1,14 @@
+{
+ "id": "012-five-sellers",
+ "series": "5 Projects That Sell for $100+",
+ "accent": "#7BD389",
+ "title": "5 beginner woodworking projects that sell for $100 or more",
+ "slides": [
+  {"type": "hook", "title": "5 builds people pay $100+ for", "sub": "All doable with basic tools", "dur": 3.0},
+  {"type": "list", "heading": "Typical selling price", "items": [["Farmhouse coffee table", "$150–250"], ["Adirondack chair", "$120–200"], ["Cornhole board set", "$120–200"], ["Entryway bench", "$100–175"], ["End-grain cutting board", "$80–150"]], "note": "Craft fair / Marketplace ranges. Not a promise.", "dur": 4.0},
+  {"type": "text", "label": "Why these sell", "heading": "Big, useful, solid wood", "body": "People pay for things they use every day and can't find in solid wood at a big-box store. Furniture-size pieces also hide the cost of your hours better than small decor.", "fix": "Build one for yourself first. It becomes your sample photo.", "dur": 4.2},
+  {"type": "list", "heading": "Rough material cost", "items": [["Coffee table (pine)", "$60–100"], ["Adirondack chair (pine)", "$50–80"], ["Cornhole boards", "$70–100"], ["Entryway bench (pine)", "$40–70"], ["Cutting board (maple)", "$40–80"]], "note": "Typical US prices. Varies by area.", "dur": 4.0},
+  {"type": "cta", "title": "Want the full plans?", "sub": "Thousands of step-by-step plans with cut lists", "button": "PLANS → LINK IN CAPTION", "next": "Follow for a new build every week", "dur": 3.0}
+ ],
+ "caption": "5 builds people actually pay $100+ for 💵 Real selling ranges next to rough material costs. Save this for the weekend! #woodworking #diy #woodworkingprojects #sidehustle #beginnerwoodworking 🪵 Full woodworking plans → https://f.mtr.cool/busqrfcvqk"
+}

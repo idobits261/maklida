@@ -1,0 +1,14 @@
+{
+ "id": "013-fence-stop-kickback",
+ "series": "Mistake #4",
+ "accent": "#E4572E",
+ "title": "Mistake #4: the table saw crosscut setup that causes kickback",
+ "slides": [
+  {"type": "hook", "title": "Your saw threw the cut-off back?", "sub": "This crosscut setup is the usual cause", "dur": 3.0},
+  {"type": "text", "label": "Mistake #4", "heading": "Using the fence as a length stop", "body": "Crosscutting with the miter gauge while the board also rides the rip fence traps the cut-off between the blade and the fence. It twists, the back of the blade grabs it and throws it toward you.", "dur": 4.4},
+  {"type": "text", "label": "The fix", "heading": "Stop block before the blade", "body": "Clamp a block to the fence in front of the blade. Butt the board against the block to set the length, then push it through with the miter gauge. The board leaves the block before the cut starts, so the cut-off has room.", "fix": "Or use a crosscut sled with a stop block on the sled.", "dur": 4.6},
+  {"type": "steps", "heading": "3 quick checks", "items": ["Only one guide holds the cut: fence OR miter gauge.", "Keep the blade guard and riving knife on.", "Stand to the side of the blade, not behind it."], "tip": "Eye and ear protection every time the saw runs.", "dur": 4.0},
+  {"type": "cta", "title": "Want the full plans?", "sub": "Thousands of step-by-step plans with cut lists", "button": "PLANS → LINK IN CAPTION", "next": "Follow for Mistake #5", "dur": 3.0}
+ ],
+ "caption": "Never use the rip fence as a stop for crosscuts ⚠️ Clamp a stop block in front of the blade instead. Save this for the weekend! #woodworking #diy #tablesaw #shopsafety #beginnerwoodworking 🪵 Full woodworking plans → https://f.mtr.cool/busqrfcvqk"
+}
