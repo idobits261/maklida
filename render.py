@@ -151,6 +151,9 @@ def build_states(ep):
     return S
 
 
+# Mix levels approved by Ido on 29.11.2026 (relative to the original mix)
+FX, KEY, MUS, MUSHI, BEAT = 0.4, 0.35, 1.9, 1.9, 2.6   # message pops, typing clicks, low pad, upper pad layer, heartbeat
+
 def synth_audio(states, path, sr=44100):
     """All sound is synthesized here: message pops, typing clicks, phone buzz, end sting, tension bed."""
     total = sum(d for _, d, _ in states)
@@ -178,11 +181,11 @@ def synth_audio(states, path, sr=44100):
         add(at, vol * np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-tt * 26))
 
     def pop_in(at):
-        blip(at, 880, 1320, 0.34)
-        blip(at + 0.09, 1320, 1760, 0.22)
+        blip(at, 880, 1320, 0.34 * FX)
+        blip(at + 0.09, 1320, 1760, 0.22 * FX)
 
     def pop_out(at):
-        blip(at, 620, 480, 0.2)
+        blip(at, 620, 480, 0.2 * FX)
 
     def click(at, vol):
         L = int(0.012 * sr)
@@ -212,19 +215,22 @@ def synth_audio(states, path, sr=44100):
     grow = 0.55 + 0.45 * (t / total).clip(0, 1)
     pad = 0.040 * (np.sin(2 * np.pi * 55 * t) + 0.7 * np.sin(2 * np.pi * 82.4 * t + 1.3) + 0.35 * np.sin(2 * np.pi * 110.6 * t)) \
         * (0.75 + 0.25 * np.sin(2 * np.pi * 0.07 * t))
-    a += pad * grow
+    # upper layer so the bed is audible on phone speakers
+    hi = 0.040 * (0.55*np.sin(2*np.pi*110*t) + 0.45*np.sin(2*np.pi*164.8*t + 0.7) + 0.30*np.sin(2*np.pi*220*t + 2.1) + 0.16*np.sin(2*np.pi*329.6*t)) * (0.7 + 0.3*np.sin(2*np.pi*0.05*t + 1.0))
+    a += (pad * MUS + hi * MUSHI) * grow
     beat = 0.0
     while beat < total - 1:
         g = 0.5 + 0.5 * beat / total
-        for off, v in ((0.0, 0.16), (0.27, 0.11)):
+        for off, v in ((0.0, 0.16 * BEAT), (0.27, 0.11 * BEAT)):
             tt = np.arange(int(0.22 * sr)) / sr
             add(beat + off, v * g * np.sin(2 * np.pi * (58 - 60 * tt) * tt) * np.exp(-tt * 20))
+            add(beat + off, v * g * 0.6 * np.sin(2 * np.pi * (124 - 120 * tt) * tt) * np.exp(-tt * 24))
         beat += 1.05
 
     at = 0.0
     for _, d, snd in states:
         if snd == "key":
-            click(at, 0.06 + 0.05 * rng.random())
+            click(at, (0.06 + 0.05 * rng.random()) * KEY)
         elif snd == "out":
             pop_out(at)
         elif snd in ("in", "buzz", "sting"):
