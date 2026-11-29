@@ -17,3 +17,4 @@ No link in bio yet. Do not mention a product on slides or captions until Ido add
 
 ## Log
 - 29.11.2026 23:44 IL: pipeline built. behavior 001-unnoticed and dream 001-falling posted now via Buffer (exit=0, status sending).
+- 30.11.2026 01:30 IL: 3 carousels a day per page; six styles locked (behavior: painting/statue/engraving, dream: landscape/color/figure), one fixed style per slot.
