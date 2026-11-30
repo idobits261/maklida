@@ -52,10 +52,17 @@ html,body{width:1080px;height:1920px;background:#000;font-family:HeeboHe,HeeboLa
 .card{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;background:#000;direction:rtl;text-align:center}
 .card h1{font-size:120px;font-weight:700;letter-spacing:-1px}.card p{font-size:52px;color:#9fb0b9}.card .ln{width:120px;height:6px;background:#14a37f;border-radius:3px}
 """.replace("%%","%")
+CSS += """
+.hl{position:absolute;left:45px;top:238px;width:821px;height:140px;display:flex;flex-direction:column;justify-content:center;gap:6px;direction:rtl;text-align:right;padding:0 10px}
+.hl small{font-size:30px;font-weight:500;color:#3fd0a3}
+.hl b{font-size:44px;font-weight:700;line-height:1.18;color:#fff}
+body.f2 .phone{left:45px;top:388px;height:1560px;transform:scale(.76)}
+"""
 if WIDE:
     CSS += """
 html,body{width:1920px;height:1080px;background:radial-gradient(ellipse at 50% 40%,#12211f 0%,#060a0c 60%,#000 100%)}
-.phone{left:50%;top:0;height:1500px;border-radius:0;transform-origin:top center;transform:translateX(-50%) scale(.72);box-shadow:0 0 120px rgba(0,0,0,.8)}
+.hl{display:none}
+body.f2 .phone,.phone{left:50%;top:0;height:1500px;border-radius:0;transform-origin:top center;transform:translateX(-50%) scale(.72) !important;box-shadow:0 0 120px rgba(0,0,0,.8)}
 .card{background:#000}
 .side{position:absolute;top:0;height:1080px;width:571px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:22px;direction:rtl;text-align:center}
 .side.r{right:0}.side.l{left:0}
@@ -88,12 +95,14 @@ def page_html(st):
         if WIDE:
             side = (f'<div class="side r"><h2>{esc(META["series"])}</h2><div class="ln"></div><p>פרק {META["episode"]}</p></div>'
                     f'<div class="side l"><div class="brand">מקליד/ה…</div><p>פרק חדש כל יום</p></div>')
+        if META.get("format") == 2 and not WIDE:
+            side = f'<div class="hl"><small>{esc(META["series"])} · פרק {META["episode"]}</small><b>{esc(META.get("hook") or "")}</b></div>'
         body = side + f'''<div class="phone">
 <div class="status"><span>{st["clock"]}</span><span class="r"><span class="bars"><i style="height:9px"></i><i style="height:14px"></i><i style="height:20px"></i><i style="height:26px"></i></span><span class="batt"><i></i></span></span></div>
 <div class="head"><span class="back">›</span><div class="av" style="background:{st["color"]}">{esc(st["avatar"])}</div><div class="who"><b>{esc(st["chat"])}</b>{sub}</div></div>
 <div class="msgs">{"".join(rows)}</div>
 <div class="bar">{inp}<div class="mic"><i></i></div></div></div>'''
-    return f'<!doctype html><html lang="he"><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>'
+    return f'<!doctype html><html lang="he"><head><meta charset="utf-8"><style>{CSS}</style></head><body class="{'f2' if META.get('format') == 2 else ''}">{body}</body></html>'
 
 
 def read_time(text, hold=None):
@@ -105,8 +114,10 @@ def read_time(text, hold=None):
 def build_states(ep):
     """Flatten the episode into (state, duration, sound) steps."""
     S = []
-    S.append(({"kind": "card", "title": ep["series"], "sub": f'פרק {ep["episode"]}'}, 2.0, None))
-    for sc in ep["scenes"]:
+    f2 = ep.get("format") == 2   # format 2: no opening card, hook message on screen from the first frame
+    if not f2:
+        S.append(({"kind": "card", "title": ep["series"], "sub": f'פרק {ep["episode"]}'}, 2.0, None))
+    for si, sc in enumerate(ep["scenes"]):
         base = dict(kind="chat", chat=sc["chat"], avatar=sc["avatar"], color=sc["color"])
         clock = sc["clock"]
         msgs = []
@@ -114,8 +125,15 @@ def build_states(ep):
         def st(typing=False, draft=None):
             return dict(base, clock=clock, typing=typing, draft=draft, msgs=[dict(m) for m in msgs])
 
-        S.append((st(), 0.9, None))
-        for ev in sc["events"]:
+        evs = list(sc["events"])
+        while evs and evs[0].get("pre"):          # messages already on screen when the scene opens
+            e = evs.pop(0)
+            msgs.append({"from": e["from"], "text": e["text"], "t": clock, "id": e.get("id")})
+        if msgs:
+            S.append((st(), sc.get("open_hold", 2.2), "in" if (f2 and si == 0) else None))
+        else:
+            S.append((st(), 0.9, None))
+        for ev in evs:
             if "clock" in ev:
                 clock = ev["clock"]
                 if msgs:
@@ -147,7 +165,7 @@ def build_states(ep):
                 S.append((st(draft=text), 0.2, None))
                 msgs.append({"from": "me", "text": text, "t": clock, "id": ev.get("id")})
                 S.append((st(), read_time(text, ev.get("hold")), "out"))
-    S.append(({"kind": "card", "title": ep.get("end_card", "הפרק הבא מחר"), "sub": ep["series"]}, 2.6, None))
+    S.append(({"kind": "card", "title": ep.get("end_card", "הפרק הבא מחר"), "sub": ep["series"]}, 1.8 if f2 else 2.6, None))
     return S
 
 
@@ -256,7 +274,7 @@ def main():
     if "--preview" in sys.argv:
         preview = [int(x) for x in sys.argv[sys.argv.index("--preview") + 1].split(",")]
     ep = json.loads(src.read_text(encoding="utf-8"))
-    META.update(series=ep["series"], episode=ep["episode"])
+    META.update(series=ep["series"], episode=ep["episode"], format=ep.get("format"), hook=ep.get("hook"))
     states = build_states(ep)
     work = out.parent / (out.stem + "_work")
     shutil.rmtree(work, ignore_errors=True); work.mkdir(parents=True)
