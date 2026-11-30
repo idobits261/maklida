@@ -22,3 +22,4 @@ No clickable link in the TikTok bios yet. Do not mention a product or a link on 
 - 29.11.2026 23:44 IL: pipeline built. behavior 001-unnoticed and dream 001-falling posted now via Buffer (exit=0, status sending).
 - 30.11.2026 01:30 IL: 3 carousels a day per page; six styles locked (behavior: painting/statue/engraving, dream: landscape/color/figure), one fixed style per slot.
 - 30.11.2026 12:50 IL: daily run. Queued behavior 002-memory (16:00, painting), 003-decisions (21:00, statue), 004-first-impressions (02:00, engraving); dream 002-chased (16:20, landscape), 003-teeth (21:20, color), 004-flying (02:20, figure). Offset +02:00.
+- 30.11.2026 12:55 IL: action result: all 6 jobs exit=0, status scheduled in Buffer (behavior 14:00Z, 19:00Z, 00:00Z; dream 14:20Z, 19:20Z, 00:20Z). Queue empty.
