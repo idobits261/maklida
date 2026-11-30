@@ -1,0 +1,53 @@
+{
+ "page": "behavior",
+ "style": "painting",
+ "id": "002-memory",
+ "title": "4 psychology facts about how your memory really works",
+ "slides": [
+  {
+   "big": true,
+   "head": "4 psychology facts about your memory",
+   "body": "All from published research",
+   "foot": "swipe →"
+  },
+  {
+   "num": "1",
+   "head": "Most forgetting happens fast",
+   "body": "Without review, people tend to forget a large part of new information within the first day. After that, forgetting slows down.",
+   "foot": "Ebbinghaus, 1885 · forgetting curve"
+  },
+  {
+   "num": "2",
+   "head": "Testing yourself beats rereading",
+   "body": "Students who practiced recalling a text remembered more of it a week later than students who simply read it again.",
+   "foot": "Roediger & Karpicke, 2006 · testing effect"
+  },
+  {
+   "num": "3",
+   "head": "One word can change a memory",
+   "body": "People asked how fast cars were going when they \"smashed\" gave higher speeds than people asked about cars that \"hit\" each other.",
+   "foot": "Loftus & Palmer, 1974"
+  },
+  {
+   "num": "4",
+   "head": "The middle gets lost",
+   "body": "In a list, people tend to remember the first and the last items best. The ones in the middle are often forgotten.",
+   "foot": "Murdock, 1962 · serial position effect"
+  },
+  {
+   "big": true,
+   "head": "Your memory is not a recording",
+   "body": "Follow for one file a day",
+   "foot": "@the.behavior.file"
+  }
+ ],
+ "caption": "4 psychology facts about how your memory really works 🧠 Every one comes from published research. Save this for the next time you study. Which one surprised you? #psychology #psychologyfacts #humanbehavior #mindset #fyp",
+ "bg": [
+  10281,
+  59960,
+  31176,
+  111614,
+  95420,
+  70133
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/004-first-impressions.json",
+ "images": [
+  "out/behavior/004-first-impressions/1.jpg",
+  "out/behavior/004-first-impressions/2.jpg",
+  "out/behavior/004-first-impressions/3.jpg",
+  "out/behavior/004-first-impressions/4.jpg",
+  "out/behavior/004-first-impressions/5.jpg",
+  "out/behavior/004-first-impressions/6.jpg"
+ ],
+ "due": "2026-12-01T02:00:00+02:00"
+}

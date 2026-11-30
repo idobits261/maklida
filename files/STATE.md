@@ -4,13 +4,14 @@
 Check followers / views on 29.12.2026.
 
 ## Counters
-- behavior next number: 002
-- dream next number: 002
+- behavior next number: 005
+- dream next number: 005
 
 ## Used (never repeat)
-- behavior topics: 001 "facts most never notice"
-- behavior facts: spotlight effect (Gilovich 2000), chameleon effect (Chartrand & Bargh 1999), mere exposure (Zajonc 1968), peak-end rule (Kahneman 1993)
-- dream themes: 001 falling
+- behavior topics: 001 "facts most never notice", 002 memory, 003 decision making, 004 first impressions
+- behavior facts: spotlight effect (Gilovich 2000), chameleon effect (Chartrand & Bargh 1999), mere exposure (Zajonc 1968), peak-end rule (Kahneman 1993), forgetting curve (Ebbinghaus 1885), testing effect (Roediger & Karpicke 2006), misinformation / leading questions (Loftus & Palmer 1974), serial position effect (Murdock 1962), loss aversion (Kahneman & Tversky 1979), anchoring (Tversky & Kahneman 1974), default effect (Johnson & Goldstein 2003), framing effect (Tversky & Kahneman 1981), 100 ms face judgments (Willis & Todorov 2006), thin slices (Ambady & Rosenthal 1993), halo effect / what is beautiful is good (Dion, Berscheid & Walster 1972), primacy in impressions (Asch 1946)
+- dream themes: 001 falling, 002 being chased, 003 teeth falling out, 004 flying
+- dream science facts: hypnic jerk (AASM), threat simulation theory (Revonsuo 2000), typical dreams survey (Nielsen 2003), REM sleep (Aserinsky & Kleitman 1953)
 
 ## Products (published on Gumroad 30.11.2026, $7 each)
 - dream: https://bitmancer7.gumroad.com/l/dream-file (100 Common Dreams, 38-page PDF)
@@ -20,3 +21,4 @@ No clickable link in the TikTok bios yet. Do not mention a product or a link on 
 ## Log
 - 29.11.2026 23:44 IL: pipeline built. behavior 001-unnoticed and dream 001-falling posted now via Buffer (exit=0, status sending).
 - 30.11.2026 01:30 IL: 3 carousels a day per page; six styles locked (behavior: painting/statue/engraving, dream: landscape/color/figure), one fixed style per slot.
+- 30.11.2026 12:50 IL: daily run. Queued behavior 002-memory (16:00, painting), 003-decisions (21:00, statue), 004-first-impressions (02:00, engraving); dream 002-chased (16:20, landscape), 003-teeth (21:20, color), 004-flying (02:20, figure). Offset +02:00.

@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/004-flying.json",
+ "images": [
+  "out/dream/004-flying/1.jpg",
+  "out/dream/004-flying/2.jpg",
+  "out/dream/004-flying/3.jpg",
+  "out/dream/004-flying/4.jpg",
+  "out/dream/004-flying/5.jpg",
+  "out/dream/004-flying/6.jpg"
+ ],
+ "due": "2026-12-01T02:20:00+02:00"
+}

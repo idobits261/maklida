@@ -1,0 +1,53 @@
+{
+ "page": "behavior",
+ "style": "statue",
+ "id": "003-decisions",
+ "title": "4 psychology facts about how you really make decisions",
+ "slides": [
+  {
+   "big": true,
+   "head": "4 psychology facts about your decisions",
+   "body": "All from published research",
+   "foot": "swipe →"
+  },
+  {
+   "num": "1",
+   "head": "Losing hurts more than winning feels good",
+   "body": "On average, people feel the pain of losing a sum of money more strongly than the pleasure of winning the same sum.",
+   "foot": "Kahneman & Tversky, 1979 · loss aversion"
+  },
+  {
+   "num": "2",
+   "head": "The first number sticks",
+   "body": "After seeing a random number from a spun wheel, people gave estimates that leaned toward it, even though it meant nothing.",
+   "foot": "Tversky & Kahneman, 1974 · anchoring"
+  },
+  {
+   "num": "3",
+   "head": "We often keep the default",
+   "body": "In countries where people are organ donors unless they opt out, consent rates are far higher than where they must opt in.",
+   "foot": "Johnson & Goldstein, 2003 · default effect"
+  },
+  {
+   "num": "4",
+   "head": "The wording changes the choice",
+   "body": "People often choose differently when the same outcome is described as lives saved instead of lives lost.",
+   "foot": "Tversky & Kahneman, 1981 · framing effect"
+  },
+  {
+   "big": true,
+   "head": "Notice it the next time you choose",
+   "body": "Follow for one file a day",
+   "foot": "@the.behavior.file"
+  }
+ ],
+ "caption": "4 psychology facts about how you really make decisions 🧠 Every one comes from published research. Save this before your next big choice. Which one do you catch yourself doing? #psychology #psychologyfacts #humanbehavior #mindset #fyp",
+ "bg": [
+  286,
+  159136,
+  73413,
+  262,
+  144965,
+  15606
+ ]
+}

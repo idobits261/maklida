@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/002-memory.json",
+ "images": [
+  "out/behavior/002-memory/1.jpg",
+  "out/behavior/002-memory/2.jpg",
+  "out/behavior/002-memory/3.jpg",
+  "out/behavior/002-memory/4.jpg",
+  "out/behavior/002-memory/5.jpg",
+  "out/behavior/002-memory/6.jpg"
+ ],
+ "due": "2026-11-30T16:00:00+02:00"
+}

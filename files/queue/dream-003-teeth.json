@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/003-teeth.json",
+ "images": [
+  "out/dream/003-teeth/1.jpg",
+  "out/dream/003-teeth/2.jpg",
+  "out/dream/003-teeth/3.jpg",
+  "out/dream/003-teeth/4.jpg",
+  "out/dream/003-teeth/5.jpg",
+  "out/dream/003-teeth/6.jpg"
+ ],
+ "due": "2026-11-30T21:20:00+02:00"
+}

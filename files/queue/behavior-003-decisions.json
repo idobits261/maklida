@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/003-decisions.json",
+ "images": [
+  "out/behavior/003-decisions/1.jpg",
+  "out/behavior/003-decisions/2.jpg",
+  "out/behavior/003-decisions/3.jpg",
+  "out/behavior/003-decisions/4.jpg",
+  "out/behavior/003-decisions/5.jpg",
+  "out/behavior/003-decisions/6.jpg"
+ ],
+ "due": "2026-11-30T21:00:00+02:00"
+}
