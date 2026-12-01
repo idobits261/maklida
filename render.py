@@ -165,7 +165,7 @@ def build_states(ep):
                 S.append((st(draft=text), 0.2, None))
                 msgs.append({"from": "me", "text": text, "t": clock, "id": ev.get("id")})
                 S.append((st(), read_time(text, ev.get("hold")), "out"))
-    S.append(({"kind": "card", "title": ep.get("end_card", "הפרק הבא מחר"), "sub": ep["series"]}, 1.8 if f2 else 2.6, None))
+    S.append(({"kind": "card", "title": ep.get("end_card", "הפרק הבא מחר"), "sub": ep["series"]}, 1.0 if f2 else 2.6, None))   # 1.0s from episode 8 (Ido, 1.12.2026): end right after the hit
     return S
 
 
