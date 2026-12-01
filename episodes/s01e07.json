@@ -1,0 +1,40 @@
+{
+  "series": "נשלח בטעות",
+  "season": 1,
+  "episode": 7,
+  "format": 2,
+  "hook": "הוא כותב שהוא בבית. הוא חונה מול החברה שלה.",
+  "owner": "נועה",
+  "end_card": "הפרק הבא מחר",
+  "scenes": [
+    {
+      "chat": "עומר ❤️",
+      "avatar": "ע",
+      "color": "#5b7a99",
+      "clock": "22:31",
+      "events": [
+        {"from": "them", "text": "שירן סיפרה לך משהו עליי?", "pre": true},
+        {"from": "me", "text": "עליך? לא"},
+        {"from": "me", "text": "למה, מה יש לספר?"},
+        {"from": "them", "text": "כלום. סתם שאלתי"},
+        {"from": "me", "text": "עומר. סתם לא שואלים דבר כזה", "hold": 2.0},
+        {"typing": 1.4},
+        {"pause": 1.0},
+        {"typing": 1.2},
+        {"from": "them", "text": "היא התקשרה אליי בשבוע שעבר", "hold": 2.4},
+        {"from": "me", "text": "שירן? אליך?"},
+        {"from": "them", "text": "כן. ביקשה שלא אגיד לך", "hold": 2.4},
+        {"from": "me", "text": "ומה היא רצתה?"},
+        {"from": "them", "text": "לא בהודעות. נדבר כשתגיעי", "hold": 2.0},
+        {"from": "me", "text": "אני עוד חמש דקות בבית"},
+        {"from": "them", "text": "מחכה לך", "hold": 1.8},
+        {"from": "me", "text": "רק תגיד לי. זה משהו רע?"},
+        {"typing": 1.5},
+        {"pause": 1.1},
+        {"typing": 1.3},
+        {"from": "them", "text": "רק תזכרי דבר אחד", "hold": 1.8},
+        {"from": "them", "text": "גם היא לא סיפרה לך הכול", "hold": 3.2, "no_typing": true, "sound": "sting"}
+      ]
+    }
+  ]
+}
