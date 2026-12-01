@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/006-water.json",
+ "images": [
+  "out/dream/006-water/1.jpg",
+  "out/dream/006-water/2.jpg",
+  "out/dream/006-water/3.jpg",
+  "out/dream/006-water/4.jpg",
+  "out/dream/006-water/5.jpg",
+  "out/dream/006-water/6.jpg"
+ ],
+ "due": "2026-12-01T21:20:00+02:00"
+}

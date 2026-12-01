@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/007-attention.json",
+ "images": [
+  "out/behavior/007-attention/1.jpg",
+  "out/behavior/007-attention/2.jpg",
+  "out/behavior/007-attention/3.jpg",
+  "out/behavior/007-attention/4.jpg",
+  "out/behavior/007-attention/5.jpg",
+  "out/behavior/007-attention/6.jpg"
+ ],
+ "due": "2026-12-02T02:00:00+02:00"
+}

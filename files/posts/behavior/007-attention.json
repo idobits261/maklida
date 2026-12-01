@@ -1,0 +1,53 @@
+{
+ "page": "behavior",
+ "style": "engraving",
+ "id": "007-attention",
+ "title": "4 psychology facts about attention",
+ "slides": [
+  {
+   "big": true,
+   "head": "4 psychology facts about attention",
+   "body": "All from published research",
+   "foot": "swipe →"
+  },
+  {
+   "num": "1",
+   "head": "You can miss a gorilla",
+   "body": "People counted basketball passes in a video. About half did not notice a person in a gorilla suit walk through the scene.",
+   "foot": "Simons & Chabris, 1999 · inattentional blindness"
+  },
+  {
+   "num": "2",
+   "head": "Your name cuts through the noise",
+   "body": "While people focused on one voice, about a third still noticed their own name spoken in a voice they were ignoring.",
+   "foot": "Moray, 1959 · cocktail party effect"
+  },
+  {
+   "num": "3",
+   "head": "You cannot switch off reading",
+   "body": "Naming the ink color of a word is slower when the word spells a different color, like RED printed in blue.",
+   "foot": "Stroop, 1935 · Stroop effect"
+  },
+  {
+   "num": "4",
+   "head": "Big changes can go unseen",
+   "body": "A stranger asking for directions was swapped for another person mid conversation. About half of the people did not notice.",
+   "foot": "Simons & Levin, 1998 · change blindness"
+  },
+  {
+   "big": true,
+   "head": "You see less than you think you see",
+   "body": "Follow for one file a day",
+   "foot": "@the.behavior.file"
+  }
+ ],
+ "caption": "4 psychology facts about attention 🧠 Every one comes from published research. Save this for the next time you are sure you saw everything. Would you have spotted the gorilla? #psychology #psychologyfacts #attention #humanbehavior #fyp",
+ "bg": [
+  41316,
+  6083,
+  58483,
+  105222,
+  17227,
+  77881
+ ]
+}

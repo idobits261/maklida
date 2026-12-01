@@ -1,0 +1,53 @@
+{
+ "page": "behavior",
+ "style": "painting",
+ "id": "005-habits",
+ "title": "4 psychology facts about habits",
+ "slides": [
+  {
+   "big": true,
+   "head": "4 psychology facts about habits",
+   "body": "All from published research",
+   "foot": "swipe →"
+  },
+  {
+   "num": "1",
+   "head": "A habit takes longer than 21 days",
+   "body": "In one study, a new daily habit took a median of 66 days to feel automatic. The range was wide, from 18 to 254 days.",
+   "foot": "Lally et al., 2010"
+  },
+  {
+   "num": "2",
+   "head": "Much of your day runs on autopilot",
+   "body": "In diary studies, people did about 43 percent of their daily actions habitually, often while thinking about something else.",
+   "foot": "Wood, Quinn & Kashy, 2002"
+  },
+  {
+   "num": "3",
+   "head": "The place can trigger the habit",
+   "body": "Moviegoers with a strong popcorn habit ate stale popcorn about as much as fresh popcorn. In a meeting room, they did not.",
+   "foot": "Neal, Wood, Wu & Kurlander, 2011"
+  },
+  {
+   "num": "4",
+   "head": "An if-then plan helps",
+   "body": "People who decide ahead, \"if it is 7 am, then I will walk\", tend to follow through more often than people with only a goal.",
+   "foot": "Gollwitzer, 1999 · implementation intentions"
+  },
+  {
+   "big": true,
+   "head": "Habits are built by repetition, not willpower alone",
+   "body": "Follow for one file a day",
+   "foot": "@the.behavior.file"
+  }
+ ],
+ "caption": "4 psychology facts about habits 🧠 Every one comes from published research. Save this for the next habit you want to build. Which habit are you working on right now? #psychology #psychologyfacts #habits #humanbehavior #fyp",
+ "bg": [
+  218072,
+  75980,
+  20686,
+  79765,
+  14594,
+  110869
+ ]
+}

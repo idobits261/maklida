@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/006-friendship.json",
+ "images": [
+  "out/behavior/006-friendship/1.jpg",
+  "out/behavior/006-friendship/2.jpg",
+  "out/behavior/006-friendship/3.jpg",
+  "out/behavior/006-friendship/4.jpg",
+  "out/behavior/006-friendship/5.jpg",
+  "out/behavior/006-friendship/6.jpg"
+ ],
+ "due": "2026-12-01T21:00:00+02:00"
+}

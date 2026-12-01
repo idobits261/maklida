@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/005-late.json",
+ "images": [
+  "out/dream/005-late/1.jpg",
+  "out/dream/005-late/2.jpg",
+  "out/dream/005-late/3.jpg",
+  "out/dream/005-late/4.jpg",
+  "out/dream/005-late/5.jpg",
+  "out/dream/005-late/6.jpg"
+ ],
+ "due": "2026-12-01T16:20:00+02:00"
+}
