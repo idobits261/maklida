@@ -14,5 +14,15 @@ General: plain, simple English. Head ≤ 9 words, body ≤ 30 words. No em dashe
 - One dream theme per carousel (teeth falling out, being chased, flying, being late, an ex, water, snakes, death, exams, being naked in public, a house with new rooms, …).
 - Always hedged: "is often read as", "may reflect", "many people report". Never predict the future, never claim a dream "means" a fact about health, death, pregnancy or a partner cheating. No medical or mental-health advice.
 - One of the 4 slides may be a sleep-science fact (then `foot` = the source, e.g. a sleep-medicine body or authors + year); one should be a reflection question for the viewer.
-- Closing slide: a question ("What did you dream last night?"), body "Follow for one dream a day", foot `@thedreamfile`.
+- Closing slide: a comment or share trigger (see Engagement), body "Follow for one dream a day", foot `@thedreamfile`.
 - Hashtags (exactly these 5): #dreams #dreammeaning #dreamtok #dreaminterpretation #learnontiktok
+
+## Engagement (Ido, 01.12.2026: ALWAYS, on every carousel)
+Goal of every carousel: likes, comments and above all shares. Be provocative and emotional, never false. Accuracy, citation and hedging rules above still win every time.
+- Hook slide (slide 1) is the most important. It must hit an emotion: surprise ("that's a myth"), "this is about me" ("you", "your brain"), mild unease ("your choices are not yours"), curiosity with an open loop (the answer is on the next slides). No plain "4 psychology facts about X" heads anymore; that goes in `title`, not on the slide.
+- Hook styles to rotate: myth-buster, "you do this and never noticed", contradiction ("Money can buy happiness. Just not how you think."), confession-style dream themes people search for (ex, cheating, death, naked, paralysis).
+- Put the strongest, most surprising fact on slide 2 so people keep swiping. Each inner head should create a small "wait, what?".
+- Closing slide head = a share or comment trigger, not a generic line. Behavior: "Send this to someone who does this", "Tag the friend who needs this", "Which one surprised you most?". Dream: "Comment the dream you keep having", "Send this to the friend who has this dream", "What did you dream last night?". Body and foot stay as above.
+- Caption: first sentence repeats the hook's tension; end with a question that can be answered in one word or one emoji (easy comments).
+- Red lines: no invented or stretched numbers, no fear about health, death or relationships, no shaming the viewer, no "dark psychology". Provocative = surprising truth, not a lie.
+- Hook bank with checked sources: `HOOKS.md`. Prefer an unused hook from there; mark it used in STATE.md.

@@ -26,3 +26,4 @@ No clickable link in the TikTok bios yet. Do not mention a product or a link on 
 - 01.12.2026 12:50 IL: daily run. Queued behavior 005-habits (16:00, painting), 006-friendship (21:00, statue), 007-attention (02:00, engraving); dream 005-late (16:20, landscape), 006-water (21:20, color), 007-new-rooms (02:20, figure). Offset +02:00.
 - 01.12.2026 12:50 IL: action result: all 6 jobs exit=0, status scheduled in Buffer (behavior 14:00Z, 19:00Z, 00:00Z; dream 14:20Z, 19:20Z, 00:20Z). Queue empty.
 - 01.12.2026 IL: Ido asked to target a more international audience. CONTENT.md: fixed hashtag sets per page, no #fyp, from the 02.12 run on.
+- 01.12.2026 IL: Ido: from now on ALWAYS provocative + emotional (true only), aim for shares/comments. Added Engagement section to CONTENT.md and HOOKS.md (10 checked hooks per page). Applies from the 02.12 run.

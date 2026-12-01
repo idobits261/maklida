@@ -12,7 +12,7 @@ Two faceless TikTok carousel pages (English, US audience). Owner: Ido. Six style
 | 02:00 / 02:20 | `engraving` | `figure` |
 
 ## Every run (6 carousels: 3 per page)
-1. `git pull`. Read `STATE.md` (counters, used topics) and `CONTENT.md` (rules).
+1. `git pull`. Read `STATE.md` (counters, used topics), `CONTENT.md` (rules, incl. Engagement) and `HOOKS.md` (hook bank).
 2. For each page write 3 new specs `posts/<page>/NNN-slug.json` (format: see `render.py` docstring and the 001 examples). 6 slides: hook (`"big": true`), 4 numbered slides, closing slide (`"big": true`). Set `"style"` by slot (table below). Do not set `bg` — the renderer picks unused artworks from that style's library.
 3. `python3 render.py posts/<page>/NNN-slug.json` → `out/<page>/NNN-slug/1..6.jpg`. Open at least slide 1 and one inner slide of each and check the text fits and is readable.
 4. For each carousel write a job `queue/<page>-NNN-slug.json`:
