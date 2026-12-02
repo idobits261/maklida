@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/009-death.json",
+ "images": [
+  "out/dream/009-death/1.jpg",
+  "out/dream/009-death/2.jpg",
+  "out/dream/009-death/3.jpg",
+  "out/dream/009-death/4.jpg",
+  "out/dream/009-death/5.jpg",
+  "out/dream/009-death/6.jpg"
+ ],
+ "due": "2026-12-02T21:20:00+02:00"
+}

@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/009-negativity-bias.json",
+ "images": [
+  "out/behavior/009-negativity-bias/1.jpg",
+  "out/behavior/009-negativity-bias/2.jpg",
+  "out/behavior/009-negativity-bias/3.jpg",
+  "out/behavior/009-negativity-bias/4.jpg",
+  "out/behavior/009-negativity-bias/5.jpg",
+  "out/behavior/009-negativity-bias/6.jpg"
+ ],
+ "due": "2026-12-02T21:00:00+02:00"
+}

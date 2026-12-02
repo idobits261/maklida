@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/008-money-happiness.json",
+ "images": [
+  "out/behavior/008-money-happiness/1.jpg",
+  "out/behavior/008-money-happiness/2.jpg",
+  "out/behavior/008-money-happiness/3.jpg",
+  "out/behavior/008-money-happiness/4.jpg",
+  "out/behavior/008-money-happiness/5.jpg",
+  "out/behavior/008-money-happiness/6.jpg"
+ ],
+ "due": "2026-12-02T16:00:00+02:00"
+}

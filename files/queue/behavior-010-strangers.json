@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/010-strangers.json",
+ "images": [
+  "out/behavior/010-strangers/1.jpg",
+  "out/behavior/010-strangers/2.jpg",
+  "out/behavior/010-strangers/3.jpg",
+  "out/behavior/010-strangers/4.jpg",
+  "out/behavior/010-strangers/5.jpg",
+  "out/behavior/010-strangers/6.jpg"
+ ],
+ "due": "2026-12-03T02:00:00+02:00"
+}
