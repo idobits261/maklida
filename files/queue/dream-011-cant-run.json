@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/011-cant-run.json",
+ "images": [
+  "out/dream/011-cant-run/1.jpg",
+  "out/dream/011-cant-run/2.jpg",
+  "out/dream/011-cant-run/3.jpg",
+  "out/dream/011-cant-run/4.jpg",
+  "out/dream/011-cant-run/5.jpg",
+  "out/dream/011-cant-run/6.jpg"
+ ],
+ "due": "2026-12-03T16:20:00+02:00"
+}

@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/012-exam.json",
+ "images": [
+  "out/dream/012-exam/1.jpg",
+  "out/dream/012-exam/2.jpg",
+  "out/dream/012-exam/3.jpg",
+  "out/dream/012-exam/4.jpg",
+  "out/dream/012-exam/5.jpg",
+  "out/dream/012-exam/6.jpg"
+ ],
+ "due": "2026-12-03T21:20:00+02:00"
+}

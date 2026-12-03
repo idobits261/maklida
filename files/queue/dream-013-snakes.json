@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/013-snakes.json",
+ "images": [
+  "out/dream/013-snakes/1.jpg",
+  "out/dream/013-snakes/2.jpg",
+  "out/dream/013-snakes/3.jpg",
+  "out/dream/013-snakes/4.jpg",
+  "out/dream/013-snakes/5.jpg",
+  "out/dream/013-snakes/6.jpg"
+ ],
+ "due": "2026-12-04T02:20:00+02:00"
+}

@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/012-choice-blindness.json",
+ "images": [
+  "out/behavior/012-choice-blindness/1.jpg",
+  "out/behavior/012-choice-blindness/2.jpg",
+  "out/behavior/012-choice-blindness/3.jpg",
+  "out/behavior/012-choice-blindness/4.jpg",
+  "out/behavior/012-choice-blindness/5.jpg",
+  "out/behavior/012-choice-blindness/6.jpg"
+ ],
+ "due": "2026-12-03T21:00:00+02:00"
+}
