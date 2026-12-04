@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/016-lost.json",
+ "images": [
+  "out/dream/016-lost/1.jpg",
+  "out/dream/016-lost/2.jpg",
+  "out/dream/016-lost/3.jpg",
+  "out/dream/016-lost/4.jpg",
+  "out/dream/016-lost/5.jpg",
+  "out/dream/016-lost/6.jpg"
+ ],
+ "due": "2026-12-05T02:20:00+02:00"
+}

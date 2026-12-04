@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/014-being-liked.json",
+ "images": [
+  "out/behavior/014-being-liked/1.jpg",
+  "out/behavior/014-being-liked/2.jpg",
+  "out/behavior/014-being-liked/3.jpg",
+  "out/behavior/014-being-liked/4.jpg",
+  "out/behavior/014-being-liked/5.jpg",
+  "out/behavior/014-being-liked/6.jpg"
+ ],
+ "due": "2026-12-04T16:00:00+02:00"
+}

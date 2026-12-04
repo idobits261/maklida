@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/014-cheating.json",
+ "images": [
+  "out/dream/014-cheating/1.jpg",
+  "out/dream/014-cheating/2.jpg",
+  "out/dream/014-cheating/3.jpg",
+  "out/dream/014-cheating/4.jpg",
+  "out/dream/014-cheating/5.jpg",
+  "out/dream/014-cheating/6.jpg"
+ ],
+ "due": "2026-12-04T16:20:00+02:00"
+}

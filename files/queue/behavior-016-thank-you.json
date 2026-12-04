@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/016-thank-you.json",
+ "images": [
+  "out/behavior/016-thank-you/1.jpg",
+  "out/behavior/016-thank-you/2.jpg",
+  "out/behavior/016-thank-you/3.jpg",
+  "out/behavior/016-thank-you/4.jpg",
+  "out/behavior/016-thank-you/5.jpg",
+  "out/behavior/016-thank-you/6.jpg"
+ ],
+ "due": "2026-12-05T02:00:00+02:00"
+}

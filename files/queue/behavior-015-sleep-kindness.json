@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/015-sleep-kindness.json",
+ "images": [
+  "out/behavior/015-sleep-kindness/1.jpg",
+  "out/behavior/015-sleep-kindness/2.jpg",
+  "out/behavior/015-sleep-kindness/3.jpg",
+  "out/behavior/015-sleep-kindness/4.jpg",
+  "out/behavior/015-sleep-kindness/5.jpg",
+  "out/behavior/015-sleep-kindness/6.jpg"
+ ],
+ "due": "2026-12-04T21:00:00+02:00"
+}
