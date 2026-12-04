@@ -76,3 +76,21 @@
 [2026-12-03 10:45 UTC] dream-013-snakes.json -> thedreamfile due=2026-12-04T02:20:00+02:00 exit=0
 ["thedreamfile", {"post": {"id": "6b11486efb2975e9ec37e54e", "status": "scheduled", "dueAt": "2026-12-04T00:20:00.000Z"}}]
 
+[2026-12-04 10:46 UTC] behavior-014-being-liked.json -> the.behavior.file due=2026-12-04T16:00:00+02:00 exit=0
+["the.behavior.file", {"post": {"id": "6b1299f7d2344030d8ce44f8", "status": "scheduled", "dueAt": "2026-12-04T14:00:00.000Z"}}]
+
+[2026-12-04 10:46 UTC] behavior-015-sleep-kindness.json -> the.behavior.file due=2026-12-04T21:00:00+02:00 exit=0
+["the.behavior.file", {"post": {"id": "6b1299f8dfbb1593cdcef9cd", "status": "scheduled", "dueAt": "2026-12-04T19:00:00.000Z"}}]
+
+[2026-12-04 10:46 UTC] behavior-016-thank-you.json -> the.behavior.file due=2026-12-05T02:00:00+02:00 exit=0
+["the.behavior.file", {"post": {"id": "6b1299fad2344030d8ce464f", "status": "scheduled", "dueAt": "2026-12-05T00:00:00.000Z"}}]
+
+[2026-12-04 10:46 UTC] dream-014-cheating.json -> thedreamfile due=2026-12-04T16:20:00+02:00 exit=0
+["thedreamfile", {"post": {"id": "6b1299fbab1784d881613902", "status": "scheduled", "dueAt": "2026-12-04T14:20:00.000Z"}}]
+
+[2026-12-04 10:46 UTC] dream-015-old-face.json -> thedreamfile due=2026-12-04T21:20:00+02:00 exit=0
+["thedreamfile", {"post": {"id": "6b1299fddfbb1593cdcefb7d", "status": "scheduled", "dueAt": "2026-12-04T19:20:00.000Z"}}]
+
+[2026-12-04 10:46 UTC] dream-016-lost.json -> thedreamfile due=2026-12-05T02:20:00+02:00 exit=0
+["thedreamfile", {"post": {"id": "6b1299feab1784d88161399c", "status": "scheduled", "dueAt": "2026-12-05T00:20:00.000Z"}}]
+
