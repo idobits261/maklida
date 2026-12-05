@@ -1,0 +1,46 @@
+{
+  "series": "נשלח בטעות",
+  "season": 1,
+  "episode": "תקציר 1 (תגיות)",
+  "label": "הסיפור עד עכשיו",
+  "format": 2,
+  "hook": "בעלה שלח לה בטעות:",
+  "owner": "נועה",
+  "end_card": "פרק חדש כל יום",
+  "scenes": [
+    {
+      "hook": "בעלה שלח לה בטעות:",
+      "chat": "עומר ❤️", "avatar": "ע", "color": "#5b7a99", "clock": "22:31", "open_hold": 3.2,
+      "events": [
+        {"from": "them", "text": "אני כבר מתגעגע. אותו חדר כמו בפעם שעברה?", "pre": true, "id": "oops"},
+        {"delete": "oops", "hold": 1.8}
+      ]
+    },
+    {
+      "hook": "היא שתקה.",
+      "chat": "שירן", "avatar": "ש", "color": "#a8617a", "clock": "22:36", "open_hold": 3.0, "open_sound": "out",
+      "events": [
+        {"from": "me", "text": "הוא חושב שלא ראיתי. שימשיך לחשוב", "pre": true}
+      ]
+    },
+    {
+      "hook": "הוא שיקר.",
+      "chat": "עומר ❤️", "avatar": "ע", "color": "#5b7a99", "clock": "22:30", "open_hold": 1.6, "open_sound": "out",
+      "events": [
+        {"from": "me", "text": "אתה בבית?", "pre": true},
+        {"from": "them", "text": "ברור. על הספה, מחכה לך", "no_typing": true, "hold": 2.4},
+        {"clock": "22:40", "pause": 0.2},
+        {"from": "me", "text": "עליתי. הבית חשוך", "instant": true, "hold": 2.4}
+      ]
+    },
+    {
+      "hook": "עכשיו, אצל החברה הכי טובה שלה:",
+      "chat": "שירן", "avatar": "ש", "color": "#a8617a", "clock": "22:41", "open_hold": 2.4, "open_sound": "in",
+      "events": [
+        {"from": "them", "text": "נועה. מישהו דופק לי בדלת", "pre": true},
+        {"from": "them", "text": "זה עומר", "no_typing": true, "hold": 1.8},
+        {"from": "them", "text": "נועה. הדלת נפתחת", "hold": 3.2, "no_typing": true, "sound": "sting"}
+      ]
+    }
+  ]
+}
