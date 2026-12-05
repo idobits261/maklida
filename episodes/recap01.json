@@ -1,0 +1,69 @@
+{
+  "series": "נשלח בטעות",
+  "season": 1,
+  "episode": "תקציר 1",
+  "label": "כל הסיפור עד עכשיו",
+  "format": 2,
+  "hook": "נועה קיבלה הודעה מבעלה. היא לא נועדה לה.",
+  "owner": "נועה",
+  "end_card": "פרק חדש כל יום",
+  "scenes": [
+    {
+      "hook": "נועה קיבלה הודעה מבעלה. היא לא נועדה לה.",
+      "chat": "עומר ❤️", "avatar": "ע", "color": "#5b7a99", "clock": "22:31", "open_hold": 3.0,
+      "events": [
+        {"from": "them", "text": "אני כבר מתגעגע. אותו חדר כמו בפעם שעברה?", "pre": true, "id": "oops"},
+        {"delete": "oops", "hold": 1.8}
+      ]
+    },
+    {
+      "hook": "היא החליטה לא להגיד לו כלום.",
+      "chat": "שירן", "avatar": "ש", "color": "#a8617a", "clock": "22:36", "open_hold": 3.2, "open_sound": "out",
+      "events": [
+        {"from": "me", "text": "הוא חושב שלא ראיתי. שימשיך לחשוב", "pre": true}
+      ]
+    },
+    {
+      "hook": "ואז החברה הכי טובה שלה הודתה: ראתה אותו במלון.",
+      "chat": "שירן", "avatar": "ש", "color": "#a8617a", "clock": "22:44", "open_hold": 2.8, "open_sound": "in",
+      "events": [
+        {"from": "them", "text": "בלובי של המלון ליד הים. יום שלישי בצהריים", "pre": true},
+        {"from": "them", "text": "הוא החזיק מפתח של חדר, נועה", "no_typing": true, "hold": 2.6}
+      ]
+    },
+    {
+      "hook": "אחר כך התברר שהוא עוקב אחרי המיקום שלה.",
+      "chat": "עומר ❤️", "avatar": "ע", "color": "#5b7a99", "clock": "22:20", "open_hold": 3.6, "open_sound": "in",
+      "events": [
+        {"from": "them", "text": "המיקום שלך פתוח אצלי. מהטיול בצפון, זוכרת?", "pre": true}
+      ]
+    },
+    {
+      "hook": "הוא שכח שגם היא רואה איפה הוא. והוא לא בבית.",
+      "chat": "עומר ❤️", "avatar": "ע", "color": "#5b7a99", "clock": "22:30", "open_hold": 2.4, "open_sound": "out",
+      "events": [
+        {"from": "me", "text": "אתה בבית?", "pre": true},
+        {"from": "them", "text": "ברור. על הספה, מחכה לך", "hold": 2.6}
+      ]
+    },
+    {
+      "hook": "כשנתפס בשקר, הוא האשים את החברה שלה.",
+      "chat": "עומר ❤️", "avatar": "ע", "color": "#5b7a99", "clock": "22:32", "open_hold": 2.8, "open_sound": "in",
+      "events": [
+        {"from": "them", "text": "הלוואה. 40 אלף. ביקשה שלא תדעי", "pre": true},
+        {"from": "them", "text": "העברתי לה לפני שבועיים. מהמשותף", "no_typing": true, "hold": 2.6}
+      ]
+    },
+    {
+      "hook": "עכשיו הוא עומד מחוץ לדלת של החברה.",
+      "chat": "שירן", "avatar": "ש", "color": "#a8617a", "clock": "22:41", "open_hold": 2.4, "open_sound": "in",
+      "events": [
+        {"from": "them", "text": "נועה. מישהו דופק לי בדלת", "pre": true},
+        {"from": "them", "text": "זה עומר", "no_typing": true, "hold": 1.6},
+        {"from": "me", "text": "שירן. המפתח הרזרבי שלך", "instant": true, "hold": 1.8},
+        {"from": "me", "text": "הוא לא פה", "instant": true, "hold": 2.0},
+        {"from": "them", "text": "נועה. הדלת נפתחת", "hold": 3.2, "no_typing": true, "sound": "sting"}
+      ]
+    }
+  ]
+}
