@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/019-childhood-home.json",
+ "images": [
+  "out/dream/019-childhood-home/1.jpg",
+  "out/dream/019-childhood-home/2.jpg",
+  "out/dream/019-childhood-home/3.jpg",
+  "out/dream/019-childhood-home/4.jpg",
+  "out/dream/019-childhood-home/5.jpg",
+  "out/dream/019-childhood-home/6.jpg"
+ ],
+ "due": "2026-12-06T02:20:00+02:00"
+}

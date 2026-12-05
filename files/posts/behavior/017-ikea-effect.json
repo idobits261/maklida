@@ -1,0 +1,53 @@
+{
+ "page": "behavior",
+ "style": "painting",
+ "id": "017-ikea-effect",
+ "title": "Why you overvalue the things you built and own",
+ "slides": [
+  {
+   "big": true,
+   "head": "Why you overvalue the things you built",
+   "body": "Your brain adds value to things for reasons that have nothing to do with quality.",
+   "foot": "swipe →"
+  },
+  {
+   "num": "1",
+   "head": "You built it, so you think it's worth more",
+   "body": "People who assembled a plain storage box themselves were willing to pay more for it than people offered the same box already built.",
+   "foot": "Norton, Mochon & Ariely, 2012 · IKEA effect"
+  },
+  {
+   "num": "2",
+   "head": "Owning a mug doubles its price in your head",
+   "body": "People given a coffee mug asked about twice as much to sell it as other people were willing to pay to buy it.",
+   "foot": "Kahneman, Knetsch & Thaler, 1990 · endowment effect"
+  },
+  {
+   "num": "3",
+   "head": "Hard to get in? You like it more.",
+   "body": "People who went through an embarrassing initiation to join a group rated that group as more interesting than people who got in easily.",
+   "foot": "Aronson & Mills, 1959 · effort justification"
+  },
+  {
+   "num": "4",
+   "head": "You even prefer the letters in your name",
+   "body": "Across several languages, people tended to like the letters of their own name more than other letters, without noticing why.",
+   "foot": "Nuttin, 1985 · name-letter effect"
+  },
+  {
+   "big": true,
+   "head": "Send this to someone who can't throw anything away",
+   "body": "Follow for one file a day",
+   "foot": "@the.behavior.file"
+  }
+ ],
+ "caption": "You overvalue the things you built, and you never noticed. 🔨 Four published findings on why \"mine\" feels worth more. Save this one. Builder or buyer? #psychology #psychologyfacts #psychologytok #humanbehavior #learnontiktok",
+ "bg": [
+  105887,
+  109487,
+  20887,
+  80463,
+  79768,
+  15701
+ ]
+}

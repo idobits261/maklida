@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/018-brakes.json",
+ "images": [
+  "out/dream/018-brakes/1.jpg",
+  "out/dream/018-brakes/2.jpg",
+  "out/dream/018-brakes/3.jpg",
+  "out/dream/018-brakes/4.jpg",
+  "out/dream/018-brakes/5.jpg",
+  "out/dream/018-brakes/6.jpg"
+ ],
+ "due": "2026-12-05T21:20:00+02:00"
+}

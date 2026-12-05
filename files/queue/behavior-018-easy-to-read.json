@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/018-easy-to-read.json",
+ "images": [
+  "out/behavior/018-easy-to-read/1.jpg",
+  "out/behavior/018-easy-to-read/2.jpg",
+  "out/behavior/018-easy-to-read/3.jpg",
+  "out/behavior/018-easy-to-read/4.jpg",
+  "out/behavior/018-easy-to-read/5.jpg",
+  "out/behavior/018-easy-to-read/6.jpg"
+ ],
+ "due": "2026-12-05T21:00:00+02:00"
+}

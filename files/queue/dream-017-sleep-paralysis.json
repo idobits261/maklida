@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/017-sleep-paralysis.json",
+ "images": [
+  "out/dream/017-sleep-paralysis/1.jpg",
+  "out/dream/017-sleep-paralysis/2.jpg",
+  "out/dream/017-sleep-paralysis/3.jpg",
+  "out/dream/017-sleep-paralysis/4.jpg",
+  "out/dream/017-sleep-paralysis/5.jpg",
+  "out/dream/017-sleep-paralysis/6.jpg"
+ ],
+ "due": "2026-12-05T16:20:00+02:00"
+}

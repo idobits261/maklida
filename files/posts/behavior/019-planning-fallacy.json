@@ -1,0 +1,53 @@
+{
+ "page": "behavior",
+ "style": "engraving",
+ "id": "019-planning-fallacy",
+ "title": "Why everything takes longer than you plan: the planning fallacy",
+ "slides": [
+  {
+   "big": true,
+   "head": "Everything takes longer than you plan. Here's why.",
+   "body": "It is not laziness. It is a well-documented thinking error with a name.",
+   "foot": "swipe →"
+  },
+  {
+   "num": "1",
+   "head": "Even your worst-case guess is too hopeful",
+   "body": "Students predicted how long their thesis would take. On average it took about three weeks longer, and fewer than a third finished on time.",
+   "foot": "Buehler, Griffin & Ross, 1994 · planning fallacy"
+  },
+  {
+   "num": "2",
+   "head": "Future you is always the disciplined one",
+   "body": "Asked to pick a snack for next week, most people chose the healthy one. Asked again at the moment of eating, most switched to the unhealthy one.",
+   "foot": "Read & van Leeuwen, 1998"
+  },
+  {
+   "num": "3",
+   "head": "Your own deadlines are too soft",
+   "body": "Students who set their own deadlines did better than those with one final deadline, but worse than those given evenly spaced deadlines.",
+   "foot": "Ariely & Wertenbroch, 2002"
+  },
+  {
+   "num": "4",
+   "head": "Listing the steps makes your guess more honest",
+   "body": "When people broke a task into its smaller parts before estimating, their time predictions grew longer and came closer to reality.",
+   "foot": "Kruger & Evans, 2004"
+  },
+  {
+   "big": true,
+   "head": "Send this to the friend who is always late",
+   "body": "Follow for one file a day",
+   "foot": "@the.behavior.file"
+  }
+ ],
+ "caption": "Everything takes longer than you plan, and it is not laziness. ⏳ Four published findings on the planning fallacy. Save this one. Early or always late? #psychology #psychologyfacts #psychologytok #humanbehavior #learnontiktok",
+ "bg": [
+  28260,
+  44743,
+  181616,
+  13119,
+  4196,
+  4118
+ ]
+}

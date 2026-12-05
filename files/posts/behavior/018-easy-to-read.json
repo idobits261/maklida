@@ -1,0 +1,53 @@
+{
+ "page": "behavior",
+ "style": "statue",
+ "id": "018-easy-to-read",
+ "title": "The illusion of transparency: people read you far less than you think",
+ "slides": [
+  {
+   "big": true,
+   "head": "You are much harder to read than you think",
+   "body": "Your feelings feel loud to you. Research suggests other people pick up far less.",
+   "foot": "swipe →"
+  },
+  {
+   "num": "1",
+   "head": "You tap a song. Almost nobody hears it.",
+   "body": "People tapped well-known songs on a table and predicted listeners would name about half. Listeners named about 1 in 40.",
+   "foot": "Newton, 1990 · tapping study"
+  },
+  {
+   "num": "2",
+   "head": "Your lies leak less than you fear",
+   "body": "People who lied in front of a group overestimated how many observers could tell. Inner feelings were less visible than they felt.",
+   "foot": "Gilovich, Savitsky & Medvec, 1998 · illusion of transparency"
+  },
+  {
+   "num": "3",
+   "head": "Your nerves on stage are mostly invisible",
+   "body": "Speakers believed they looked more nervous than the audience actually saw. Those told about this illusion tended to give better speeches.",
+   "foot": "Savitsky & Gilovich, 2003"
+  },
+  {
+   "num": "4",
+   "head": "Your text sounds clearer in your head",
+   "body": "People were overconfident that their tone in an email, like sarcasm, would be understood. Readers got it less often than senders expected.",
+   "foot": "Kruger, Epley, Parker & Ng, 2005"
+  },
+  {
+   "big": true,
+   "head": "Tag the friend who thinks everyone can tell",
+   "body": "Follow for one file a day",
+   "foot": "@the.behavior.file"
+  }
+ ],
+ "caption": "You are much harder to read than you think. 🎭 Four published findings on the illusion of transparency. Save this before your next presentation. Open book or poker face? #psychology #psychologyfacts #psychologytok #humanbehavior #learnontiktok",
+ "bg": [
+  118570,
+  107863,
+  104094,
+  120518,
+  120515,
+  70960
+ ]
+}
