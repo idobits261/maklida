@@ -136,8 +136,13 @@ def build_voice(out):
 NOTE_CSS = render._FACES + """
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;background:#000;font-family:HeeboHe,HeeboLa,sans-serif;color:#f2f2f2;overflow:hidden}
-.hl{position:absolute;left:45px;top:250px;width:821px;direction:rtl;text-align:right;padding:0 10px;font-size:30px;font-weight:500;color:#3fd0a3}
-.note{position:absolute;left:45px;top:310px;width:821px;height:1190px;background:#1c1c1e;border-radius:34px;direction:rtl;overflow:hidden}
+.hl{position:absolute;left:45px;top:266px;width:821px;direction:rtl;text-align:right;padding:0 10px}
+.hl span{display:inline-block;font-size:40px;font-weight:700;color:#06231c;background:#3fd0a3;border-radius:14px;padding:2px 20px 4px}
+.end{position:absolute;inset:0;background:#000;direction:rtl;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:30px;padding:0 230px 0 70px}
+.end span{font-size:60px;font-weight:700;color:#06231c;background:#3fd0a3;border-radius:20px;padding:2px 30px 8px}
+.end h1{font-size:88px;line-height:1.15;margin:0;text-wrap:balance}
+.end p{font-size:44px;color:#9fb0b9;margin:0}
+.note{position:absolute;left:45px;top:350px;width:821px;height:1150px;background:#1c1c1e;border-radius:34px;direction:rtl;overflow:hidden}
 .top{height:92px;display:flex;align-items:center;justify-content:space-between;padding:0 30px;color:#e5b93c;font-size:32px;font-weight:500}
 .top .st{direction:ltr;color:#dfe5e8;font-size:26px}
 .in{padding:6px 38px}
@@ -166,7 +171,7 @@ def note_html(done, typing=None, cls=""):
     if typing is not None:
         rows += f'<p class="{cls}">{html.escape(typing)}<span class="cur"></span></p>'
     return (f'<!doctype html><html lang="he"><head><meta charset="utf-8"><style>{NOTE_CSS}</style></head><body>'
-            f'<div class="hl">{SERIES} · הסיפור עד עכשיו</div>'
+            f'<div class="hl"><span>הסיפור עד עכשיו</span></div>'
             f'<div class="note"><div class="top"><span>‹ פתקים</span><span class="st">22:42</span></div>'
             f'<div class="in"><div class="d">היום, 22:42</div><h1>מה שאני יודעת</h1>{rows}</div></div></body></html>')
 
@@ -183,7 +188,9 @@ def build_notes(out):
             states.append((note_html(done, text[:cut], cls), 2 / FPS, "key"))
         done.append((text, cls))
         states.append((note_html(done), hold, "sting" if cls == "last" else None))
-    states.append((card("פרק חדש כל יום"), 1.0, None))
+    end = (f'<!doctype html><html lang="he"><head><meta charset="utf-8"><style>{NOTE_CSS}</style></head><body><div class="end">'
+           f'<span>הסיפור עד עכשיו</span><h1>מה שנועה יודעת על בעלה</h1><p>פרק חדש כל יום · {SERIES}</p></div></body></html>')
+    states.append((end, 1.0, None))
     encode(states, out)
 
 
