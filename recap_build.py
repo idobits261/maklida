@@ -171,7 +171,7 @@ def note_html(done, typing=None, cls=""):
     if typing is not None:
         rows += f'<p class="{cls}">{html.escape(typing)}<span class="cur"></span></p>'
     return (f'<!doctype html><html lang="he"><head><meta charset="utf-8"><style>{NOTE_CSS}</style></head><body>'
-            f'<div class="hl"><span>הסיפור עד עכשיו</span></div>'
+            f'<div class="hl"><span>תקציר הפרקים הקודמים</span></div>'
             f'<div class="note"><div class="top"><span>‹ פתקים</span><span class="st">22:42</span></div>'
             f'<div class="in"><div class="d">היום, 22:42</div><h1>מה שאני יודעת</h1>{rows}</div></div></body></html>')
 
@@ -189,7 +189,7 @@ def build_notes(out):
         done.append((text, cls))
         states.append((note_html(done), hold, "sting" if cls == "last" else None))
     end = (f'<!doctype html><html lang="he"><head><meta charset="utf-8"><style>{NOTE_CSS}</style></head><body><div class="end">'
-           f'<span>הסיפור עד עכשיו</span><h1>מה שנועה יודעת על בעלה</h1><p>פרק חדש כל יום · {SERIES}</p></div></body></html>')
+           f'<span>תקציר הפרקים הקודמים</span><h1>מה שנועה יודעת על בעלה</h1><p>פרק חדש כל יום · {SERIES}</p></div></body></html>')
     states.append((end, 1.0, None))
     encode(states, out)
 
