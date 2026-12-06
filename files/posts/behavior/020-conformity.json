@@ -1,0 +1,53 @@
+{
+ "page": "behavior",
+ "style": "painting",
+ "id": "020-conformity",
+ "title": "Why you follow the crowd: 4 classic findings on conformity",
+ "slides": [
+  {
+   "big": true,
+   "head": "You would deny what your own eyes see",
+   "body": "Most people are sure they would not. The experiments say otherwise.",
+   "foot": "swipe →"
+  },
+  {
+   "num": "1",
+   "head": "Most people gave an answer they knew was wrong",
+   "body": "Asked which line matched in length, about 3 in 4 people went along with a group's clearly wrong answer at least once.",
+   "foot": "Asch, 1956 · conformity"
+  },
+  {
+   "num": "2",
+   "head": "A calm room can keep you in your seat",
+   "body": "Smoke filled a room. Alone, 75% of people reported it. Sitting with two others who stayed calm, only 10% did.",
+   "foot": "Latané & Darley, 1968 · bystander effect"
+  },
+  {
+   "num": "3",
+   "head": "If enough people look up, you will too",
+   "body": "When one person stared up at a building, about 4 in 10 passers-by looked up. When fifteen stared, more than 8 in 10 did.",
+   "foot": "Milgram, Bickman & Berkowitz, 1969"
+  },
+  {
+   "num": "4",
+   "head": "Hits are partly made by the crowd",
+   "body": "When listeners could see what others downloaded, popular songs got far more popular. The same song could be a hit in one group and a flop in another.",
+   "foot": "Salganik, Dodds & Watts, 2006"
+  },
+  {
+   "big": true,
+   "head": "Tag the friend who never follows the crowd",
+   "body": "Follow for one file a day",
+   "foot": "@the.behavior.file"
+  }
+ ],
+ "caption": "You would deny what your own eyes see, and most people are sure they would not. 👀 Four classic findings on following the crowd. Save this one. Leader or follower? #psychology #psychologyfacts #psychologytok #humanbehavior #learnontiktok",
+ "bg": [
+  862,
+  15708,
+  95998,
+  16367,
+  24684,
+  111317
+ ]
+}

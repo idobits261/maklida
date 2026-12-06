@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/021-phone-wont-work.json",
+ "images": [
+  "out/dream/021-phone-wont-work/1.jpg",
+  "out/dream/021-phone-wont-work/2.jpg",
+  "out/dream/021-phone-wont-work/3.jpg",
+  "out/dream/021-phone-wont-work/4.jpg",
+  "out/dream/021-phone-wont-work/5.jpg",
+  "out/dream/021-phone-wont-work/6.jpg"
+ ],
+ "due": "2026-12-06T21:20:00+02:00"
+}

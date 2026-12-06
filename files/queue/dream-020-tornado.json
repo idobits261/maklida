@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/020-tornado.json",
+ "images": [
+  "out/dream/020-tornado/1.jpg",
+  "out/dream/020-tornado/2.jpg",
+  "out/dream/020-tornado/3.jpg",
+  "out/dream/020-tornado/4.jpg",
+  "out/dream/020-tornado/5.jpg",
+  "out/dream/020-tornado/6.jpg"
+ ],
+ "due": "2026-12-06T16:20:00+02:00"
+}

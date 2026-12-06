@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/021-above-average.json",
+ "images": [
+  "out/behavior/021-above-average/1.jpg",
+  "out/behavior/021-above-average/2.jpg",
+  "out/behavior/021-above-average/3.jpg",
+  "out/behavior/021-above-average/4.jpg",
+  "out/behavior/021-above-average/5.jpg",
+  "out/behavior/021-above-average/6.jpg"
+ ],
+ "due": "2026-12-06T21:00:00+02:00"
+}

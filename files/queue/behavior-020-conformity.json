@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/020-conformity.json",
+ "images": [
+  "out/behavior/020-conformity/1.jpg",
+  "out/behavior/020-conformity/2.jpg",
+  "out/behavior/020-conformity/3.jpg",
+  "out/behavior/020-conformity/4.jpg",
+  "out/behavior/020-conformity/5.jpg",
+  "out/behavior/020-conformity/6.jpg"
+ ],
+ "due": "2026-12-06T16:00:00+02:00"
+}

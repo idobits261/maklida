@@ -1,0 +1,13 @@
+{
+ "channel": "thedreamfile",
+ "spec": "posts/dream/022-love-with-stranger.json",
+ "images": [
+  "out/dream/022-love-with-stranger/1.jpg",
+  "out/dream/022-love-with-stranger/2.jpg",
+  "out/dream/022-love-with-stranger/3.jpg",
+  "out/dream/022-love-with-stranger/4.jpg",
+  "out/dream/022-love-with-stranger/5.jpg",
+  "out/dream/022-love-with-stranger/6.jpg"
+ ],
+ "due": "2026-12-07T02:20:00+02:00"
+}

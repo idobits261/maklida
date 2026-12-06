@@ -1,0 +1,53 @@
+{
+ "page": "behavior",
+ "style": "engraving",
+ "id": "022-illusory-truth",
+ "title": "Why repeated claims feel true: the illusory truth effect",
+ "slides": [
+  {
+   "big": true,
+   "head": "Hear a claim enough times and it feels true",
+   "body": "Your brain often confuses familiar with true. This effect has a name.",
+   "foot": "swipe →"
+  },
+  {
+   "num": "1",
+   "head": "Knowing better does not fully protect you",
+   "body": "Repeating a false statement made people rate it as more true, even when it went against facts they already knew.",
+   "foot": "Fazio, Brashier, Payne & Marsh, 2015"
+  },
+  {
+   "num": "2",
+   "head": "One exposure can be enough",
+   "body": "People who had seen a false news headline just once tended to rate it as more accurate when they saw it again later.",
+   "foot": "Pennycook, Cannon & Rand, 2018"
+  },
+  {
+   "num": "3",
+   "head": "This was first shown almost 50 years ago",
+   "body": "People rated trivia statements over several weeks. The ones that were repeated were judged more true each time, whether true or false.",
+   "foot": "Hasher, Goldstein & Toppino, 1977 · illusory truth effect"
+  },
+  {
+   "num": "4",
+   "head": "Easy to read feels more true",
+   "body": "Statements printed in colors that were easy to read were judged true more often than the same kind of statements printed in hard-to-read colors.",
+   "foot": "Reber & Schwarz, 1999"
+  },
+  {
+   "big": true,
+   "head": "Send this to someone who believes everything online",
+   "body": "Follow for one file a day",
+   "foot": "@the.behavior.file"
+  }
+ ],
+ "caption": "Hear a claim enough times and it starts to feel true. 🔁 Four published findings on the illusory truth effect. Save this one. Ever believed something just because everyone said it? #psychology #psychologyfacts #psychologytok #humanbehavior #learnontiktok",
+ "bg": [
+  44617,
+  62560,
+  41316,
+  6083,
+  58483,
+  105222
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "channel": "the.behavior.file",
+ "spec": "posts/behavior/022-illusory-truth.json",
+ "images": [
+  "out/behavior/022-illusory-truth/1.jpg",
+  "out/behavior/022-illusory-truth/2.jpg",
+  "out/behavior/022-illusory-truth/3.jpg",
+  "out/behavior/022-illusory-truth/4.jpg",
+  "out/behavior/022-illusory-truth/5.jpg",
+  "out/behavior/022-illusory-truth/6.jpg"
+ ],
+ "due": "2026-12-07T02:00:00+02:00"
+}
