@@ -21,9 +21,10 @@ No clickable link in the TikTok bios yet. Do not mention a product or a link on 
 
 ## Scheduled in TikTok (with sound, via Chrome)
 - behavior: 020 (6.12 16:00), 021 (6.12 21:00), 022 (7.12 02:00), 023 (7.12 16:00), 024 (7.12 21:00), 025 (8.12 02:00). Next behavior slots to fill: 8.12 16:00, 21:00, 9.12 02:00.
+- dream: 020 (6.12 21:20), 021 (7.12 02:20), 022 (7.12 16:20). Next dream slots to fill: 7.12 21:20, 8.12 02:20, then 8.12 16:20.
 
 ## Waiting for upload
-- dream: 020-tornado (6.12 16:20), 021-phone-wont-work (6.12 21:20), 022-love-with-stranger (7.12 02:20). Rendered; removed from the Buffer queue (in Buffer drafts). Upload when the dream account is logged in; reschedule any slot already passed to the next free slot.
+- (none)
 
 ## Experiments
 - 07-09.12.2026: behavior back to original "4 psychology facts" format + old hashtags (see CONTENT.md). Dream: search-friendly hooks. 3 posts a day per page (Ido 06.12: keep 3). Baseline from 06.12 report: behavior posts 009-019 averaged ~130 views; 002-008 averaged ~590. Ido 06.12: no Hebrew test, both pages stay English. Next decision after the 3 test days: keep old format or return to Engagement style.
@@ -50,3 +51,4 @@ No clickable link in the TikTok bios yet. Do not mention a product or a link on 
 - 06.12.2026 13:20 IL: Ido approved changes after the 06.12 TikTok Studio report: 2 carousels a day per page from 07.12, behavior format test 07-09.12, dream search-friendly hooks. Already-queued 02:00 posts of 07.12 stay as they are.
 - 06.12.2026 13:45 IL: Ido: no Hebrew. Both pages stay in English.
 - 06.12.2026 14:30 IL: Ido: Buffer has no music, stop it. All 6 Buffer posts of 06.12 moved to Buffer drafts. Behavior 020-022 + new 023-025 (old format) uploaded via TikTok Studio in Chrome with instrumental sounds, scheduled. Dream 020-022 waiting for the dream login. Back to 3 posts a day.
+- 06.12.2026 16:55 IL: dream 020-022 uploaded via TikTok Studio with instrumental sounds (16:20 slot had passed, so shifted: 21:20, 02:20, 16:20 next day). Chrome is currently logged in to the dream account.
