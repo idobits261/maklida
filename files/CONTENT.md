@@ -10,7 +10,7 @@ Test whether the drop after 02.12 came from the new hook/caption/hashtag style. 
 - `title` = the slide 1 head.
 - Caption template: "4 psychology facts about <topic> 🧠 Every one comes from published research. Save this <short reason>. <one simple question>?" + hashtags exactly: #psychology #psychologyfacts #<one topic word> #humanbehavior #fyp (the old set, on purpose for this test).
 - Pick broad everyday topics (the best performers were habits, attention, money, memory, decisions): e.g. sleep, motivation, procrastination, stress, learning, body language, attraction, happiness. Not a topic already in STATE.md.
-- From 10.12: keep this format until STATE.md says otherwise (a decision on a Hebrew test will be written there).
+- From 10.12: keep this format until STATE.md says otherwise. Both pages stay in English (Ido, 06.12: no Hebrew).
 
 ## dream, from 07.12.2026: search-friendly
 Dream posts get real search traffic (up to 7.6%). Keep the Engagement rules, but:

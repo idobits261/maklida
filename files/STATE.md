@@ -20,7 +20,7 @@ Check followers / views on 29.12.2026.
 No clickable link in the TikTok bios yet. Do not mention a product or a link on slides or captions until Ido writes here that the bio link is live.
 
 ## Experiments
-- 07-09.12.2026: behavior back to original "4 psychology facts" format + old hashtags (see CONTENT.md). Dream: search-friendly hooks. 2 posts a day per page (16:00/21:00 + dream +20 min), 02:00 slot stopped. Baseline from 06.12 report: behavior posts 009-019 averaged ~130 views; 002-008 averaged ~590. Next decision (Hebrew test or not) will be written here.
+- 07-09.12.2026: behavior back to original "4 psychology facts" format + old hashtags (see CONTENT.md). Dream: search-friendly hooks. 2 posts a day per page (16:00/21:00 + dream +20 min), 02:00 slot stopped. Baseline from 06.12 report: behavior posts 009-019 averaged ~130 views; 002-008 averaged ~590. Ido 06.12: no Hebrew test, both pages stay English. Next decision after the 3 test days: keep old format or return to Engagement style.
 
 ## Log
 - 29.11.2026 23:44 IL: pipeline built. behavior 001-unnoticed and dream 001-falling posted now via Buffer (exit=0, status sending).
@@ -42,3 +42,4 @@ No clickable link in the TikTok bios yet. Do not mention a product or a link on 
 - 06.12.2026 12:50 IL: daily run. Queued behavior 020-conformity (16:00, painting), 021-above-average (21:00, statue), 022-illusory-truth (02:00, engraving); dream 020-tornado (16:20, landscape), 021-phone-wont-work (21:20, color), 022-love-with-stranger (02:20, figure). Offset +02:00. New hooks written (bank used up); no science slide in today's dream carousels.
 - 06.12.2026 12:55 IL: action result: all 6 jobs exit=0, status scheduled in Buffer (behavior 14:00Z, 19:00Z, 00:00Z; dream 14:20Z, 19:20Z, 00:20Z). Queue empty.
 - 06.12.2026 13:20 IL: Ido approved changes after the 06.12 TikTok Studio report: 2 carousels a day per page from 07.12, behavior format test 07-09.12, dream search-friendly hooks. Already-queued 02:00 posts of 07.12 stay as they are.
+- 06.12.2026 13:45 IL: Ido: no Hebrew. Both pages stay in English.
