@@ -1,5 +1,24 @@
 # Content rules
 
+# Experiment (Ido, 06.12.2026) — overrides the Engagement section below where they conflict
+
+## behavior, runs of 07, 08 and 09.12.2026: back to the original format
+Test whether the drop after 02.12 came from the new hook/caption/hashtag style. Copy the format of `posts/behavior/005-habits.json` exactly:
+- Slide 1: `head` "4 psychology facts about <topic>", `body` "All from published research", `foot` "swipe →". No provocative hook head.
+- Slides 2-5: one finding each, as before (citation rules unchanged).
+- Closing slide: a plain one-line takeaway as `head` (like "Habits are built by repetition, not willpower alone"), body "Follow for one file a day", foot `@the.behavior.file`. No share/tag trigger.
+- `title` = the slide 1 head.
+- Caption template: "4 psychology facts about <topic> 🧠 Every one comes from published research. Save this <short reason>. <one simple question>?" + hashtags exactly: #psychology #psychologyfacts #<one topic word> #humanbehavior #fyp (the old set, on purpose for this test).
+- Pick broad everyday topics (the best performers were habits, attention, money, memory, decisions): e.g. sleep, motivation, procrastination, stress, learning, body language, attraction, happiness. Not a topic already in STATE.md.
+- From 10.12: keep this format until STATE.md says otherwise (a decision on a Hebrew test will be written there).
+
+## dream, from 07.12.2026: search-friendly
+Dream posts get real search traffic (up to 7.6%). Keep the Engagement rules, but:
+- Slide 1 head must contain the plain phrase people type, e.g. "Dreaming about snakes?", "Teeth falling out in a dream?". Short and readable in one second.
+- Caption first sentence = "<Dream> dream meaning:" phrasing, e.g. "Dreaming about snakes meaning 🐍 ...".
+- Prefer widely searched themes not yet used, e.g. spiders, hair falling out, a dead relative visiting, fire, a baby, a wedding, bugs, cats, dogs, being pregnant (hedged, never medical). Skip violent themes.
+
+
 General: plain, simple English. Head ≤ 9 words, body ≤ 30 words. No em dashes. No emojis on slides (caption may have one). Caption: 1–2 sentences + a question or "save this" + 5 hashtags. Never use #fyp or #foryou (too broad, gives no audience signal). Target a US / international audience: use the page's fixed set below. `title` ≤ 90 chars. Never repeat a topic or a single fact listed in STATE.md.
 
 ## behavior (The Behavior File)
