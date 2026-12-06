@@ -53,10 +53,16 @@ html,body{width:1080px;height:1920px;background:#000;font-family:HeeboHe,HeeboLa
 .card h1{font-size:120px;font-weight:700;letter-spacing:-1px}.card p{font-size:52px;color:#9fb0b9}.card .ln{width:120px;height:6px;background:#14a37f;border-radius:3px}
 """.replace("%%","%")
 CSS += """
-.hl{position:absolute;left:45px;top:238px;width:821px;height:140px;display:flex;flex-direction:column;justify-content:center;gap:6px;direction:rtl;text-align:right;padding:0 10px}
-.hl small{font-size:30px;font-weight:500;color:#3fd0a3}
-.hl b{font-size:44px;font-weight:700;line-height:1.18;color:#fff}
-body.f2 .phone{left:45px;top:388px;height:1560px;transform:scale(.76)}
+/* Cover-safe layout (Ido, 6.12.2026): every frame works as a thumbnail. Profile grids crop ~240px off the top,
+   so the header starts below that; the episode number is a big pill; the phone's bottom edge stays where it was. */
+.hl{position:absolute;left:45px;top:262px;width:821px;height:200px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px;direction:rtl;text-align:right;padding:0 10px}
+.hl small{font-size:40px;font-weight:700;color:#06231c;background:#3fd0a3;border-radius:14px;padding:2px 20px 4px}
+.hl b{font-size:48px;font-weight:700;line-height:1.16;color:#fff;text-wrap:balance}
+body.f2 .phone{left:45px;top:474px;height:1447px;transform:scale(.76)}
+.card.c2{align-items:flex-start;justify-content:center;text-align:right;padding:0 230px 0 70px;gap:30px}
+.card.c2 small{font-size:64px;font-weight:700;color:#06231c;background:#3fd0a3;border-radius:20px;padding:2px 30px 8px}
+.card.c2 h1{font-size:84px;line-height:1.15;letter-spacing:0;text-wrap:balance}
+.card.c2 p{font-size:44px;color:#9fb0b9}
 """
 if WIDE:
     CSS += """
@@ -76,7 +82,9 @@ def esc(s):
 
 
 def page_html(st):
-    if st["kind"] == "card":
+    if st["kind"] == "card" and META.get("format") == 2 and not WIDE:   # end card doubles as the cover: episode number + hook
+        body = f'<div class="card c2"><small>פרק {META["episode"]}</small><h1>{esc(META.get("hook") or "")}</h1><p>{esc(st["title"])} · {esc(st["sub"])}</p></div>'
+    elif st["kind"] == "card":
         body = f'<div class="card"><h1>{esc(st["title"])}</h1><div class="ln"></div><p>{esc(st["sub"])}</p></div>'
     else:
         rows = []
@@ -96,7 +104,7 @@ def page_html(st):
             side = (f'<div class="side r"><h2>{esc(META["series"])}</h2><div class="ln"></div><p>פרק {META["episode"]}</p></div>'
                     f'<div class="side l"><div class="brand">מקליד/ה…</div><p>פרק חדש כל יום</p></div>')
         if META.get("format") == 2 and not WIDE:
-            side = f'<div class="hl"><small>{esc(META["series"])} · פרק {META["episode"]}</small><b>{esc(META.get("hook") or "")}</b></div>'
+            side = f'<div class="hl"><small>פרק {META["episode"]}</small><b>{esc(META.get("hook") or "")}</b></div>'
         body = side + f'''<div class="phone">
 <div class="status"><span>{st["clock"]}</span><span class="r"><span class="bars"><i style="height:9px"></i><i style="height:14px"></i><i style="height:20px"></i><i style="height:26px"></i></span><span class="batt"><i></i></span></span></div>
 <div class="head"><span class="back">›</span><div class="av" style="background:{st["color"]}">{esc(st["avatar"])}</div><div class="who"><b>{esc(st["chat"])}</b>{sub}</div></div>
