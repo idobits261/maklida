@@ -21,10 +21,10 @@ No clickable link in the TikTok bios yet. Do not mention a product or a link on 
 
 ## Scheduled in TikTok (with sound, via Chrome)
 - behavior: 020 (6.12 16:00), 021 (6.12 21:00), 022 (7.12 02:00), 023 (7.12 16:00), 024 (7.12 21:00), 025 (8.12 02:00). Next behavior slots to fill: 8.12 16:00, 21:00, 9.12 02:00.
-- dream: 020 (6.12 21:20), 021 (7.12 02:20), 022 (7.12 16:20). Next dream slots to fill: 7.12 21:20, 8.12 02:20, then 8.12 16:20.
+- dream: 020 (6.12 21:20), 021 (7.12 02:20), 022 (7.12 16:20), 023 (7.12 21:20), 024 (8.12 02:20). Next dream slots to fill: 8.12 16:20, 21:20, 9.12 02:20.
 
 ## Waiting for upload
-- dream: 023-spiders (7.12 21:20, color), 024-hair-falling-out (8.12 02:20, figure). Rendered in `out/dream/`. If a slot has passed at upload time, move to the next free dream slot.
+- (none)
 
 ## Experiments
 - 07-09.12.2026: behavior back to original "4 psychology facts" format + old hashtags (see CONTENT.md). Dream: search-friendly hooks. 3 posts a day per page (Ido 06.12: keep 3). Baseline from 06.12 report: behavior posts 009-019 averaged ~130 views; 002-008 averaged ~590. Ido 06.12: no Hebrew test, both pages stay English. Next decision after the 3 test days: keep old format or return to Engagement style.
@@ -53,3 +53,4 @@ No clickable link in the TikTok bios yet. Do not mention a product or a link on 
 - 06.12.2026 14:30 IL: Ido: Buffer has no music, stop it. All 6 Buffer posts of 06.12 moved to Buffer drafts. Behavior 020-022 + new 023-025 (old format) uploaded via TikTok Studio in Chrome with instrumental sounds, scheduled. Dream 020-022 waiting for the dream login. Back to 3 posts a day.
 - 06.12.2026 16:55 IL: dream 020-022 uploaded via TikTok Studio with instrumental sounds (16:20 slot had passed, so shifted: 21:20, 02:20, 16:20 next day). Chrome is currently logged in to the dream account.
 - 07.12.2026 12:50 IL: daily run (cloud, no access to Chrome on Ido's computer). Behavior: all three slots of today (16:00, 21:00, 02:00) were already scheduled (023-025), nothing new created. Dream: 16:20 already scheduled (022); created and rendered 023-spiders (21:20, color) and 024-hair-falling-out (02:20, figure), search-friendly hooks, no science slide. Not uploaded: listed under Waiting for upload.
+- 07.12.2026 14:05 IL: manual upload (Ido asked in chat). Dream 023-spiders (7.12 21:20, sound Ethereal (Ambient)) and 024-hair-falling-out (8.12 02:20, sound snowfall) scheduled via TikTok Studio in Chrome; verified on tiktokstudio/content. TikTok sound search returned no results; used the Recent tab. Daily task now runs bound to Ido's computer.
