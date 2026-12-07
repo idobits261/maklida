@@ -83,7 +83,8 @@ def esc(s):
 
 def page_html(st):
     if st["kind"] == "card" and META.get("format") == 2 and not WIDE:   # end card doubles as the cover: episode number + hook
-        body = f'<div class="card c2"><small>פרק {META["episode"]}</small><h1>{esc(META.get("hook") or "")}</h1><p>{esc(st["title"])} · {esc(st["sub"])}</p></div>'
+        big = META.get("question") or META.get("hook") or ""   # from episode 13: the debate question closes the episode (Ido, 7.12.2026)
+        body = f'<div class="card c2"><small>פרק {META["episode"]}</small><h1>{esc(big)}</h1><p>{esc(st["title"])} · {esc(st["sub"])}</p></div>'
     elif st["kind"] == "card":
         body = f'<div class="card"><h1>{esc(st["title"])}</h1><div class="ln"></div><p>{esc(st["sub"])}</p></div>'
     else:
@@ -173,7 +174,7 @@ def build_states(ep):
                 S.append((st(draft=text), 0.2, None))
                 msgs.append({"from": "me", "text": text, "t": clock, "id": ev.get("id")})
                 S.append((st(), read_time(text, ev.get("hold")), "out"))
-    S.append(({"kind": "card", "title": ep.get("end_card", "הפרק הבא מחר"), "sub": ep["series"]}, 1.0 if f2 else 2.6, None))   # 1.0s from episode 8 (Ido, 1.12.2026): end right after the hit
+    S.append(({"kind": "card", "title": ep.get("end_card", "הפרק הבא מחר"), "sub": ep["series"]}, (2.4 if ep.get("question") else 1.0) if f2 else 2.6, None))   # 1.0s from episode 8 (Ido, 1.12.2026): end right after the hit
     return S
 
 
@@ -282,7 +283,7 @@ def main():
     if "--preview" in sys.argv:
         preview = [int(x) for x in sys.argv[sys.argv.index("--preview") + 1].split(",")]
     ep = json.loads(src.read_text(encoding="utf-8"))
-    META.update(series=ep["series"], episode=ep["episode"], format=ep.get("format"), hook=ep.get("hook"))
+    META.update(series=ep["series"], episode=ep["episode"], format=ep.get("format"), hook=ep.get("hook"), question=ep.get("question"))
     states = build_states(ep)
     work = out.parent / (out.stem + "_work")
     shutil.rmtree(work, ignore_errors=True); work.mkdir(parents=True)

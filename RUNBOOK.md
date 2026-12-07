@@ -13,7 +13,7 @@
 ## שלבים
 1. לקרוא SERIES.md, STATE.md ואת כל episodes/*.json. N = "הפרק הבא" ב-STATE.md.
    אם videos/s01eNN.mp4 כבר קיים ו-STATE אומר שפורסם: לעצור (אין כפילויות). אם N > 30: לעצור ולדווח שהעונה נגמרה.
-2. לכתוב episodes/s01eNN.json לפי כללי SERIES.md. לבדוק שה-JSON תקין. לעבור על "כללי מעורבות" ב-SERIES.md אחד-אחד לפני רינדור.
+2. לכתוב episodes/s01eNN.json לפי כללי SERIES.md, כולל "כללי תנועה" (מפרק 13): שלוש מכות, מבחן "מה השתנה", hook חדש, שדה question. לפני הרינדור לעבור על הרשימה ולתקן. לבדוק שה-JSON תקין. לעבור על "כללי מעורבות" ב-SERIES.md אחד-אחד לפני רינדור.
 3. סביבה: python3 עם numpy ו-playwright (pip install --break-system-packages numpy playwright), ffmpeg, Chrome (channel="chrome"; אם אין: `playwright install chromium` ולהחליף ב-render.py את channel).
 4. לרנדר:
    python3 render.py episodes/s01eNN.json videos/s01eNN.mp4
@@ -25,7 +25,7 @@
 8. לפרסם דרך כלי Buffer (create_post, mode "shareNow", schedulingType "automatic"), 2 פוסטים בלבד, שניהם עם הקובץ האנכי:
    - youtube short: metadata.youtube {type:"short", title:"נשלח בטעות | פרק N", categoryId:"24"}
    - tiktok. (לא לשלוח thumbnailOffset: נוסה על התקציר ב-6.12.2026 וטיקטוק הציג בכל זאת את הפריים הראשון. תמונת השער היא הפריים הראשון, ולכן הוא חייב להכיל "פרק N", hook והודעת פתיחה.)
-   טקסט לשניהם (מפרק 8): "נשלח בטעות | פרק N. <שורת טיזר בלי ספוילר>. פרק חדש כל יום. <שאלה מפלגת אחת, לפי כללי המעורבות ב-SERIES.md>? #סיפורבהודעות #דרמה #מתח #סדרה"
+   טקסט לשניהם (מפרק 8): "נשלח בטעות | פרק N. <שורת טיזר בלי ספוילר>. פרק חדש כל יום. <השאלה מהשדה question של הפרק> #סיפורבהודעות #דרמה #מתח #סדרה"
    בלי בקשה מפורשת ללייק/תגובה/שיתוף.
    לא מפרסמים: אינסטגרם ויוטיוב סרטון רגיל. אין יותר סרטון שבועי ארוך (החלטה מ-1.12.2026).
 9. לבדוק ב-list_posts שהשניים במצב sent/sending בלי error. לרשום ביומן ב-STATE.md ולדחוף.
