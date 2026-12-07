@@ -64,6 +64,25 @@ body.f2 .phone{left:45px;top:474px;height:1447px;transform:scale(.76)}
 .card.c2 h1{font-size:84px;line-height:1.15;letter-spacing:0;text-wrap:balance}
 .card.c2 p{font-size:44px;color:#9fb0b9}
 """
+CSS += """
+/* Openings test (Ido, 8.12.2026): "end" = strongest line alone, clock runs back, then the chat. Screenshot bubbles ("shot"). */
+.solo{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:48px;direction:rtl;padding-bottom:120px}
+.solo .fr{font-size:44px;color:#8fa3ad}
+.solo .bb{width:960px;background:#212e36;border-radius:52px;border-start-start-radius:10px;padding:52px 56px;font-size:108px;font-weight:700;line-height:1.2;text-align:right}
+.rew{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;direction:rtl;padding-bottom:120px}
+.rew h1{font-size:112px;font-weight:700}.rew p{font-size:190px;font-weight:500;color:#3fd0a3;direction:ltr;letter-spacing:-2px}
+.b.shot{padding:12px 12px 10px;width:74%}
+.sh{border-radius:18px;overflow:hidden;background:#0a1014;border:2px solid #2c3a43}
+.sh .hd{display:flex;align-items:center;gap:16px;padding:14px 18px;background:#1b262d;font-size:34px;font-weight:500}
+.sh .hd i{width:56px;height:56px;border-radius:50%;background:#5b7a99;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:30px;font-weight:700}
+.sh .bd{padding:70px 16px 22px;display:flex;flex-direction:column}
+.sh .bd span{align-self:flex-start;max-width:92%;background:#212e36;border-radius:20px;border-start-start-radius:5px;padding:12px 18px 8px;font-size:38px;line-height:1.3}
+.sh .bd small{display:block;font-size:22px;color:#9db0b8;direction:ltr;text-align:left;margin-top:2px}
+.sh.tr{background:#f4f6f8;color:#16212b;border-color:#f4f6f8;padding:26px 28px 24px;text-align:center}
+.sh.tr .ok{width:70px;height:70px;border-radius:50%;background:#1f9d6b;color:#fff;font-size:44px;line-height:70px;margin:0 auto 10px}
+.sh.tr b{display:block;font-size:36px}.sh.tr .am{font-size:66px;font-weight:700;margin:6px 0 12px;direction:ltr}
+.sh.tr .rw{display:flex;justify-content:space-between;font-size:32px;padding:10px 0;border-top:2px solid #dde3e8}.sh.tr .rw span:first-child{color:#6b7a86}
+"""
 if WIDE:
     CSS += """
 html,body{width:1920px;height:1080px;background:radial-gradient(ellipse at 50% 40%,#12211f 0%,#060a0c 60%,#000 100%)}
@@ -81,10 +100,25 @@ def esc(s):
     return html.escape(s)
 
 
+def shot_html(sh):
+    if sh.get("kind") == "transfer":
+        return (f'<div class="sh tr"><div class="ok">✓</div><b>ההעברה בוצעה</b><div class="am">{esc(sh["amount"])}</div>'
+                f'<div class="rw"><span>לחשבון</span><span style="direction:ltr">····{esc(sh["account"])}</span></div>'
+                f'<div class="rw"><span>שם המוטב</span><span>{esc(sh["name"])}</span></div></div>')
+    return (f'<div class="sh"><div class="hd"><i>{esc(sh["name"][0])}</i>{esc(sh["name"])}</div>'
+            f'<div class="bd"><span>{esc(sh["text"])}<small>{esc(sh["time"])}</small></span></div></div>')
+
+
 def page_html(st):
     if st["kind"] == "card" and META.get("format") == 2 and not WIDE:   # end card doubles as the cover: episode number + hook
         big = META.get("question") or META.get("hook") or ""   # from episode 13: the debate question closes the episode (Ido, 7.12.2026)
         body = f'<div class="card c2"><small>פרק {META["episode"]}</small><h1>{esc(big)}</h1><p>{esc(st["title"])} · {esc(st["sub"])}</p></div>'
+    elif st["kind"] in ("solo", "rew"):
+        hl = ""   # clean opening: nothing but the line (Ido, 8.12.2026); tag and hook come back with the chat
+        if st["kind"] == "solo":
+            body = hl + f'<div class="solo"><div class="fr">{esc(st["who"])}</div><div class="bb" style="transform:scale({st["scale"]})">{esc(st["text"])}</div></div>'
+        else:
+            body = hl + f'<div class="rew"><h1>{esc(st["label"])}</h1><p>{esc(st["clock"])}</p></div>'
     elif st["kind"] == "card":
         body = f'<div class="card"><h1>{esc(st["title"])}</h1><div class="ln"></div><p>{esc(st["sub"])}</p></div>'
     else:
@@ -95,6 +129,8 @@ def page_html(st):
                 continue
             if m.get("deleted"):
                 rows.append(f'<div class="b {m["from"]} del"><span class="x">⊘</span>הודעה זו נמחקה<span class="m">{m["t"]}</span></div>')
+            elif m.get("shot"):
+                rows.append(f'<div class="b {m["from"]} shot">{shot_html(m["shot"])}<span class="m">{m["t"]}</span></div>')
             else:
                 rows.append(f'<div class="b {m["from"]}">{esc(m["text"])}<span class="m">{m["t"]}</span></div>')
         sub = '<span class="t">מקליד/ה…</span>' if st["typing"] else '<span>מחובר/ת</span>'
@@ -126,6 +162,17 @@ def build_states(ep):
     f2 = ep.get("format") == 2   # format 2: no opening card, hook message on screen from the first frame
     if not f2:
         S.append(({"kind": "card", "title": ep["series"], "sub": f'פרק {ep["episode"]}'}, 2.0, None))
+    co = ep.get("cold_open") if ep.get("opening") == "end" else None
+    if co:   # the strongest line alone, then the clock runs back to where the episode starts
+        for k, z in enumerate((1.05, 1.03, 1.015, 1.005)):
+            S.append(({"kind": "solo", "text": co["text"], "who": co["who"], "scale": z}, STEP, "boom" if k == 0 else None))
+        S.append(({"kind": "solo", "text": co["text"], "who": co["who"], "scale": 1}, co.get("hold", 1.6), None))
+        h0, m0 = map(int, co["from"].split(":")); h1, m1 = map(int, co["to"].split(":"))
+        a, b = h0 * 60 + m0, h1 * 60 + m1
+        mins = list(range(a, b - 1, -1)) if a - b <= 6 else [round(a - (a - b) * i / 6) for i in range(7)]
+        for k, mm in enumerate(mins):
+            last = k == len(mins) - 1
+            S.append(({"kind": "rew", "label": co["label"], "clock": f"{mm // 60:02d}:{mm % 60:02d}"}, 0.5 if last else (0.4 if k == 0 else 0.26), "tick"))
     for si, sc in enumerate(ep["scenes"]):
         base = dict(kind="chat", chat=sc["chat"], avatar=sc["avatar"], color=sc["color"])
         clock = sc["clock"]
@@ -139,7 +186,7 @@ def build_states(ep):
             e = evs.pop(0)
             msgs.append({"from": e["from"], "text": e["text"], "t": clock, "id": e.get("id")})
         if msgs:
-            S.append((st(), sc.get("open_hold", 2.2), "in" if (f2 and si == 0) else None))
+            S.append((st(), sc.get("open_hold", 1.5 if (co and si == 0) else 2.2), "in" if (f2 and si == 0) else None))
         else:
             S.append((st(), 0.9, None))
         for ev in evs:
@@ -162,8 +209,8 @@ def build_states(ep):
             text = ev["text"]
             if ev["from"] == "them":
                 if not ev.get("no_typing"):
-                    S.append((st(typing=True), max(0.7, min(1.5, 0.45 + 0.028 * len(text))), None))
-                msgs.append({"from": "them", "text": text, "t": clock, "id": ev.get("id")})
+                    S.append((st(typing=True), 0.9 if ev.get("shot") else max(0.7, min(1.5, 0.45 + 0.028 * len(text))), None))
+                msgs.append({"from": "them", "text": text, "t": clock, "id": ev.get("id"), "shot": ev.get("shot")})
                 S.append((st(), read_time(text, ev.get("hold")), ev.get("sound", "in")))
             else:
                 dur = max(0.6, min(1.9, 0.045 * len(text)))
@@ -244,8 +291,10 @@ def synth_audio(states, path, sr=44100):
         * (0.75 + 0.25 * np.sin(2 * np.pi * 0.07 * t))
     # upper layer so the bed is audible on phone speakers
     hi = 0.040 * (0.55*np.sin(2*np.pi*110*t) + 0.45*np.sin(2*np.pi*164.8*t + 0.7) + 0.30*np.sin(2*np.pi*220*t + 2.1) + 0.16*np.sin(2*np.pi*329.6*t)) * (0.7 + 0.3*np.sin(2*np.pi*0.05*t + 1.0))
-    a += (pad * MUS + hi * MUSHI) * grow
-    beat = 0.0
+    t_open = sum(d for s_, d, _ in states[: next((i for i, x in enumerate(states) if x[0].get("kind") not in ("solo", "rew")), 0)])
+    bed_in = ((t - t_open) / 0.5).clip(0, 1) if t_open else 1.0   # cold open is silent: music and heartbeat start with the chat
+    a += (pad * MUS + hi * MUSHI) * grow * bed_in
+    beat = t_open
     while beat < total - 1:
         g = 0.5 + 0.5 * beat / total
         for off, v in ((0.0, 0.16 * BEAT), (0.27, 0.11 * BEAT)):
@@ -260,13 +309,20 @@ def synth_audio(states, path, sr=44100):
             click(at, (0.06 + 0.05 * rng.random()) * KEY)
         elif snd == "out":
             pop_out(at)
+        elif snd == "boom":      # cold open hit (openings test, 8.12.2026)
+            tt = np.arange(int(1.4 * sr)) / sr      # boom with a ding on top, as in the sample Ido picked (8.12.2026)
+            add(at, 0.75 * np.sin(2 * np.pi * (46 + 30 * np.exp(-tt * 9)) * tt) * np.exp(-tt * 3.2))
+            add(at + 0.02, tone(880, 0.5, 7, 0.12))
+        elif snd == "tick":      # clock running back
+            add(at, tone(1400, 0.07, 60, 0.16)); click(at, 0.12)
         elif snd in ("in", "buzz", "sting"):
             pop_in(at)
             if snd == "sting":
                 sting(at)
         at += d
     fade = int(0.5 * sr)
-    a[:fade] *= np.linspace(0, 1, fade)
+    f_in = int(0.02 * sr) if states and states[0][2] == "boom" else fade   # a cold open starts on the hit
+    a[:f_in] *= np.linspace(0, 1, f_in)
     a = a[: int(total * sr)]
     a[-fade:] *= np.linspace(1, 0, fade)
     a = np.tanh(a * 1.15)
