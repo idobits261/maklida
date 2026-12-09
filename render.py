@@ -72,6 +72,18 @@ CSS += """
 .rew{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;direction:rtl;padding-bottom:120px}
 .rew h1{font-size:112px;font-weight:700}.rew p{font-size:190px;font-weight:500;color:#3fd0a3;direction:ltr;letter-spacing:-2px}
 .b.shot{padding:12px 12px 10px;width:74%}
+/* Lock-screen opening (Ido, 8.12.2026): full screen, no tag or hook; vibrate, notification drops in, tap, chat opens */
+.lks{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 18%,#2a3d48 0%,#0d161b 55%,#05090b 100%);direction:rtl;display:flex;flex-direction:column;align-items:center}
+.lks .st{width:100%;height:92px;display:flex;align-items:flex-end;justify-content:flex-end;padding:0 56px 14px;gap:14px;direction:ltr}
+.lks .big{font-size:250px;font-weight:400;margin-top:170px;letter-spacing:-4px;direction:ltr;line-height:1;color:#e9edef}
+.lks .lk{font-size:50px;margin-top:150px}
+.lks .hint{position:absolute;bottom:60px;width:380px;height:10px;border-radius:5px;background:#e9edef;opacity:.8}
+.lks .rnd{position:absolute;bottom:130px;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.12)}
+.lks .nt{position:absolute;top:780px;left:40px;width:1000px;background:rgba(48,62,70,.96);border-radius:44px;padding:32px 40px 36px;text-align:right;box-shadow:0 20px 60px rgba(0,0,0,.5);color:#e9edef}
+.lks .nt .a{display:flex;justify-content:space-between;font-size:34px;color:#aebac1;margin-bottom:14px}
+.lks .nt .a span:first-child{color:#25d366;font-weight:500}
+.lks .nt b{display:block;font-size:48px;margin-bottom:8px}.lks .nt p{font-size:54px;line-height:1.28}
+.lks .dot{position:absolute;left:465px;top:880px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.28);border:5px solid rgba(255,255,255,.6)}
 .sh{border-radius:18px;overflow:hidden;background:#0a1014;border:2px solid #2c3a43}
 .sh .hd{display:flex;align-items:center;gap:16px;padding:14px 18px;background:#1b262d;font-size:34px;font-weight:500}
 .sh .hd i{width:56px;height:56px;border-radius:50%;background:#5b7a99;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:30px;font-weight:700}
@@ -113,6 +125,16 @@ def page_html(st):
     if st["kind"] == "card" and META.get("format") == 2 and not WIDE:   # end card doubles as the cover: episode number + hook
         big = META.get("question") or META.get("hook") or ""   # from episode 13: the debate question closes the episode (Ido, 7.12.2026)
         body = f'<div class="card c2"><small>פרק {META["episode"]}</small><h1>{esc(big)}</h1><p>{esc(st["title"])} · {esc(st["sub"])}</p></div>'
+    elif st["kind"] == "lock":
+        sh = st.get("shake", 0)
+        nt = ""
+        if st.get("note") is not None:
+            nt = (f'<div class="nt" style="transform:translateY({st["note"]}px) scale({0.96 if st.get("tap") else 1});opacity:{1 if st["note"] == 0 else 0.6}">'
+                  f'<div class="a"><span>הודעה חדשה</span><span>עכשיו</span></div><b>{esc(st["who"])}</b><p>{esc(st["text"])}</p></div>')
+        dot = '<div class="dot"></div>' if st.get("tap") else ""
+        body = (f'<div class="lks" style="transform:translateX({sh}px)"><div class="st"><span class="bars"><i style="height:9px"></i><i style="height:14px"></i><i style="height:20px"></i><i style="height:26px"></i></span><span class="batt"><i></i></span></div>'
+                f'<div class="big">{esc(st["clock"])}</div><div class="lk">🔒</div>{nt}'
+                f'<div class="rnd" style="left:70px"></div><div class="rnd" style="right:70px"></div><div class="hint"></div>{dot}</div>')
     elif st["kind"] in ("solo", "rew"):
         hl = ""   # clean opening: nothing but the line (Ido, 8.12.2026); tag and hook come back with the chat
         if st["kind"] == "solo":
@@ -173,6 +195,15 @@ def build_states(ep):
         for k, mm in enumerate(mins):
             last = k == len(mins) - 1
             S.append(({"kind": "rew", "label": co["label"], "clock": f"{mm // 60:02d}:{mm % 60:02d}"}, 0.5 if last else (0.4 if k == 0 else 0.26), "tick"))
+    if ep.get("opening") == "lock":   # lock screen: vibrate, the pre message drops in as a notification, tap, chat opens
+        sc0 = ep["scenes"][0]; pre = next(e for e in sc0["events"] if e.get("pre"))
+        L = dict(kind="lock", clock=sc0["clock"], who=sc0["chat"], text=pre["text"])
+        S.append((dict(L, note=None), 0.3, "lockbuzz"))
+        for k, (y, sh) in enumerate(((-260, 6), (-90, -6), (0, 5))):
+            S.append((dict(L, note=y, shake=sh), STEP, None))
+        S.append((dict(L, note=0, shake=-4), STEP, None))
+        S.append((dict(L, note=0), 1.25, None))
+        S.append((dict(L, note=0, tap=True), 0.22, "tap"))
     for si, sc in enumerate(ep["scenes"]):
         base = dict(kind="chat", chat=sc["chat"], avatar=sc["avatar"], color=sc["color"])
         clock = sc["clock"]
@@ -186,7 +217,8 @@ def build_states(ep):
             e = evs.pop(0)
             msgs.append({"from": e["from"], "text": e["text"], "t": clock, "id": e.get("id")})
         if msgs:
-            S.append((st(), sc.get("open_hold", 1.5 if (co and si == 0) else 2.2), "in" if (f2 and si == 0) else None))
+            lk = ep.get("opening") == "lock" and si == 0
+            S.append((st(), sc.get("open_hold", 1.5 if ((co or lk) and si == 0) else 2.2), None if lk else ("in" if (f2 and si == 0) else None)))
         else:
             S.append((st(), 0.9, None))
         for ev in evs:
@@ -291,7 +323,7 @@ def synth_audio(states, path, sr=44100):
         * (0.75 + 0.25 * np.sin(2 * np.pi * 0.07 * t))
     # upper layer so the bed is audible on phone speakers
     hi = 0.040 * (0.55*np.sin(2*np.pi*110*t) + 0.45*np.sin(2*np.pi*164.8*t + 0.7) + 0.30*np.sin(2*np.pi*220*t + 2.1) + 0.16*np.sin(2*np.pi*329.6*t)) * (0.7 + 0.3*np.sin(2*np.pi*0.05*t + 1.0))
-    t_open = sum(d for s_, d, _ in states[: next((i for i, x in enumerate(states) if x[0].get("kind") not in ("solo", "rew")), 0)])
+    t_open = sum(d for s_, d, _ in states[: next((i for i, x in enumerate(states) if x[0].get("kind") not in ("solo", "rew", "lock")), 0)])
     bed_in = ((t - t_open) / 0.5).clip(0, 1) if t_open else 1.0   # cold open is silent: music and heartbeat start with the chat
     a += (pad * MUS + hi * MUSHI) * grow * bed_in
     beat = t_open
@@ -313,6 +345,10 @@ def synth_audio(states, path, sr=44100):
             tt = np.arange(int(1.4 * sr)) / sr      # boom with a ding on top, as in the sample Ido picked (8.12.2026)
             add(at, 0.75 * np.sin(2 * np.pi * (46 + 30 * np.exp(-tt * 9)) * tt) * np.exp(-tt * 3.2))
             add(at + 0.02, tone(880, 0.5, 7, 0.12))
+        elif snd == "lockbuzz":  # lock-screen opening: phone vibrates, notification sound
+            buzz(at); add(at + 0.04, tone(1175, 0.12, 14, 0.3) * 0.8); add(at + 0.16, tone(1568, 0.4, 9, 0.3) * 0.8)
+        elif snd == "tap":
+            click(at, 0.25); blip(at + 0.03, 700, 1100, 0.18 * FX)
         elif snd == "tick":      # clock running back
             add(at, tone(1400, 0.07, 60, 0.16)); click(at, 0.12)
         elif snd in ("in", "buzz", "sting"):
@@ -321,7 +357,7 @@ def synth_audio(states, path, sr=44100):
                 sting(at)
         at += d
     fade = int(0.5 * sr)
-    f_in = int(0.02 * sr) if states and states[0][2] == "boom" else fade   # a cold open starts on the hit
+    f_in = int(0.02 * sr) if states and states[0][2] in ("boom", "lockbuzz") else fade   # a cold open starts on the hit
     a[:f_in] *= np.linspace(0, 1, f_in)
     a = a[: int(total * sr)]
     a[-fade:] *= np.linspace(1, 0, fade)
