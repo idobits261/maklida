@@ -163,7 +163,13 @@ def page_html(st):
             side = (f'<div class="side r"><h2>{esc(META["series"])}</h2><div class="ln"></div><p>פרק {META["episode"]}</p></div>'
                     f'<div class="side l"><div class="brand">מקליד/ה…</div><p>פרק חדש כל יום</p></div>')
         if META.get("format") == 2 and not WIDE:
-            side = f'<div class="hl"><small>פרק {META["episode"]}</small><b>{esc(META.get("hook") or "")}</b></div>'
+            hk = META.get("hook") or ""
+            if st.get("hookn") is not None:   # first-person opening: the hook appears word by word (openings test, 10.12.2026)
+                ws = hk.split(" ")
+                hk_html = " ".join(esc(w) if k < st["hookn"] else f'<span style="visibility:hidden">{esc(w)}</span>' for k, w in enumerate(ws))
+            else:
+                hk_html = esc(hk)
+            side = f'<div class="hl"><small>פרק {META["episode"]}</small><b>{hk_html}</b></div>'
         body = side + f'''<div class="phone">
 <div class="status"><span>{st["clock"]}</span><span class="r"><span class="bars"><i style="height:9px"></i><i style="height:14px"></i><i style="height:20px"></i><i style="height:26px"></i></span><span class="batt"><i></i></span></span></div>
 <div class="head"><span class="back">›</span><div class="av" style="background:{st["color"]}">{esc(st["avatar"])}</div><div class="who"><b>{esc(st["chat"])}</b>{sub}</div></div>
@@ -218,7 +224,13 @@ def build_states(ep):
             msgs.append({"from": e["from"], "text": e["text"], "t": clock, "id": e.get("id")})
         if msgs:
             lk = ep.get("opening") == "lock" and si == 0
-            S.append((st(), sc.get("open_hold", 1.5 if ((co or lk) and si == 0) else 2.2), None if lk else ("in" if (f2 and si == 0) else None)))
+            if ep.get("opening") == "first" and si == 0 and ep.get("hook"):   # hook in Noa's voice, word by word above the chat
+                nw = len(ep["hook"].split(" "))
+                for k in range(1, nw + 1):
+                    S.append((dict(st(), hookn=k), 0.16, "in" if k == 1 else "key"))
+                S.append((st(), 0.7, None))
+            else:
+                S.append((st(), sc.get("open_hold", 1.5 if ((co or lk) and si == 0) else 2.2), None if lk else ("in" if (f2 and si == 0) else None)))
         else:
             S.append((st(), 0.9, None))
         for ev in evs:
