@@ -198,9 +198,13 @@ def build_states(ep):
         h0, m0 = map(int, co["from"].split(":")); h1, m1 = map(int, co["to"].split(":"))
         a, b = h0 * 60 + m0, h1 * 60 + m1
         mins = list(range(a, b - 1, -1)) if a - b <= 6 else [round(a - (a - b) * i / 6) for i in range(7)]
+        rw = co.get("rewind")   # short clock (Ido, 9.12.2026): whole rewind in about rw seconds, three ticks
+        if rw:
+            mins = [a, (a + b) // 2, b] if a - b >= 2 else [a, b]
         for k, mm in enumerate(mins):
             last = k == len(mins) - 1
-            S.append(({"kind": "rew", "label": co["label"], "clock": f"{mm // 60:02d}:{mm % 60:02d}"}, 0.5 if last else (0.4 if k == 0 else 0.26), "tick"))
+            d = rw / len(mins) if rw else (0.5 if last else (0.4 if k == 0 else 0.26))
+            S.append(({"kind": "rew", "label": co["label"], "clock": f"{mm // 60:02d}:{mm % 60:02d}"}, d, "tick"))
     if ep.get("opening") == "lock":   # lock screen: vibrate, the pre message drops in as a notification, tap, chat opens
         sc0 = ep["scenes"][0]; pre = next(e for e in sc0["events"] if e.get("pre"))
         L = dict(kind="lock", clock=sc0["clock"], who=sc0["chat"], text=pre["text"])
