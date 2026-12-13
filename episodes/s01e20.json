@@ -10,7 +10,7 @@
   "end_card": "הפרק הבא מחר",
   "scenes": [
     {
-      "chat": "עומר ❤️", "avatar": "ע", "color": "#5b7a99", "clock": "11:01",
+      "chat": "עומר ❤️", "avatar": "ע", "color": "#5b7a99", "clock": "11:01", "open_hold": 2.4,
       "events": [
         {"from": "them", "text": "הכרטיס על השם שלך באמת בשבילך", "pre": true},
         {"from": "me", "text": "שקרן. שירן אמורה לטוס איתך, עם הדרכון שלי"},

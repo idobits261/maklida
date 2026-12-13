@@ -232,7 +232,7 @@ def build_states(ep):
                 nw = len(ep["hook"].split(" "))
                 for k in range(1, nw + 1):
                     S.append((dict(st(), hookn=k), 0.16, "in" if k == 1 else "key"))
-                S.append((st(), 0.7, None))
+                S.append((st(), sc.get("open_hold", 0.7), None))   # reading time after the typed hook (Ido, 13.12.2026)
             else:
                 S.append((st(), sc.get("open_hold", 1.5 if ((co or lk) and si == 0) else 2.2), None if lk else ("in" if (f2 and si == 0) else None)))
         else:
