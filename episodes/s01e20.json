@@ -31,7 +31,7 @@
         {"typing": 1.4},
         {"pause": 0.8},
         {"typing": 1.2},
-        {"from": "them", "text": "הוא שכח דבר אחד. שני הדרכונים אצלי", "hold": 3.2, "sound": "sting", "no_typing": true}
+        {"from": "them", "text": "הוא שכח דבר אחד. הדרכון שלו אצלי", "hold": 3.2, "sound": "sting", "no_typing": true}
       ]
     }
   ]
